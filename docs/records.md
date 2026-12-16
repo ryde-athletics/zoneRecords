@@ -10,9 +10,10 @@ The zone record for every event after each meet from 23/24 to 26/27. One section
 - ✓: on the programme, but no record yet (no valid mark, e.g. no entrants).
 - —: not contested (at that spec) that season.
 - When U17 split into 16s and 17s in 24/25, the 17s carried on the old U17 records and the 16s started fresh. So the 16s' 23/24 column shows ✓: the event ran in the combined U17 group, whose records appear under 17s. North Met held no U20 events in 24/25, so U20 starts in 25/26.
-- North Met runs every hurdle at 76cm.
 
-The two tables at the end list every record set at the 24/25, 25/26 and 26/27 meets, with a link to the online results to check it against. 24/25 links go to littlearesults.com, 25/26 to the AthleticLIVE event, and 26/27 to the AthleticLIVE meet page (no per-event links are available).
+Many older sprint records are hand times (to a tenth). They haven't been standardised for electronic timing; see [hand-timing.md](hand-timing.md) for the records that would change if they were.
+
+The two tables at the end list every record set at the 24/25, 25/26 and 26/27 meets, with a link to the online results to check it against. 24/25 links go to littlearesults.com, 25/26 to the AthleticLIVE event, and 26/27 to the AthleticLIVE event (or the meet page where an event's page wasn't captured).
 
 ## 7s Boys
 
@@ -47,7 +48,7 @@ The two tables at the end list every record set at the 24/25, 25/26 and 26/27 me
 | 70m | 10.60 - Ben Kinasch - 2008 | 10.60 - Ben Kinasch - 2008 | 10.60 - Ben Kinasch - 2008 | 10.60 - Ben Kinasch - 2008 |
 | 100m | 15.20 - Ben Kinasch - 2008 | 15.20 - Ben Kinasch - 2008 | 15.20 - Ben Kinasch - 2008 | 15.20 - Ben Kinasch - 2008 |
 | 200m | 31.00 - Alexander Pettigrew - 2000 | 31.00 - Alexander Pettigrew - 2000 | 31.00 - Alexander Pettigrew - 2000 | 31.00 - Alexander Pettigrew - 2000 |
-| 400m Pack Start | 1:21.76 - Joshua Ekers - 2023 | 🎉 1:20.59 - Alexander Freese - 2024 | 1:20.59 - Alexander Freese - 2024 | 1:20.59 - Alexander Freese - 2024 |
+| 400m Pack Start | 1:21.76 - Joshua Ekers - 2023 | 🎉 [1:20.59](http://www.littlearesults.com/Data/2024/17_NMZ/241129F052.htm) - Alexander Freese - 2024 | 1:20.59 - Alexander Freese - 2024 | 1:20.59 - Alexander Freese - 2024 |
 | 700m Pack Start | 2:14.30 - Alexander Pettigrew - 2000 | 2:14.30 - Alexander Pettigrew - 2000 | 2:14.30 - Alexander Pettigrew - 2000 | 2:14.30 - Alexander Pettigrew - 2000 |
 | 60m Hurdles (45cm) | 10.70 - Alexander Pettigrew - 2000 | 10.70 - Alexander Pettigrew - 2000 | 10.70 - Alexander Pettigrew - 2000 | 10.70 - Alexander Pettigrew - 2000 |
 | Shot Put (1.5kg) | 8.59m - Daniel Menin - 2010 | 8.59m - Daniel Menin - 2010 | 8.59m - Daniel Menin - 2010 | 8.59m - Daniel Menin - 2010 |
@@ -141,10 +142,10 @@ The two tables at the end list every record set at the 24/25, 25/26 and 26/27 me
 | 400m | 1:01.20 - Alexander Pettigrew - 2003 | 1:01.20 - Alexander Pettigrew - 2003 | 1:01.20 - Alexander Pettigrew - 2003 | 1:01.20 - Alexander Pettigrew - 2003 |
 | 800m | 2:22.30 - Alexander Pettigrew - 2003 | 2:22.30 - Alexander Pettigrew - 2003 | 2:22.30 - Alexander Pettigrew - 2003 | 2:22.30 - Alexander Pettigrew - 2003 |
 | 1500m | 5:01.20 - Ben Bishop - 2011 | 5:01.20 - Ben Bishop - 2011 | 5:01.20 - Ben Bishop - 2011 | 5:01.20 - Ben Bishop - 2011 |
-| 1100m Walk | 6:00.70 - Jordan Mulhearn - 2003 | 6:00.70 - Jordan Mulhearn - 2003 | 6:00.70 - Jordan Mulhearn - 2003 | 🎉 5:57.92 - Jaiden Chahal - 2026 |
+| 1100m Walk | 6:00.70 - Jordan Mulhearn - 2003 | 6:00.70 - Jordan Mulhearn - 2003 | 6:00.70 - Jordan Mulhearn - 2003 | 🎉 [5:57.92](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958482) - Jaiden Chahal - 2026 |
 | 80m Hurdles (60cm) | 13.83 - Zak Evans - 2019 | 13.83 - Zak Evans - 2019 | 13.83 - Zak Evans - 2019 | 13.83 - Zak Evans - 2019 |
 | Shot Put (2kg) | 12.85m - Daniel Menin - 2013 | 12.85m - Daniel Menin - 2013 | 12.85m - Daniel Menin - 2013 | 12.85m - Daniel Menin - 2013 |
-| Discus (500g) | 35.14m - Andre Liyanage - 2023 | 🎉 37.51m - Archer W Griffiths - 2024 | 37.51m - Archer W Griffiths - 2024 | 37.51m - Archer W Griffiths - 2024 |
+| Discus (500g) | 35.14m - Andre Liyanage - 2023 | 🎉 [37.51m](http://www.littlearesults.com/Data/2024/17_NMZ/241129F210.htm) - Archer W Griffiths - 2024 | 37.51m - Archer W Griffiths - 2024 | 37.51m - Archer W Griffiths - 2024 |
 | Javelin (400g) | 25.20m - Ethan Hemakumara - 2018 | 25.20m - Ethan Hemakumara - 2018 | 25.20m - Ethan Hemakumara - 2018 | 25.20m - Ethan Hemakumara - 2018 |
 | High Jump | 1.51m - J Faint - 2001 | 1.51m - J Faint - 2001 | 1.51m - J Faint - 2001 | 1.51m - J Faint - 2001 |
 | Long Jump | 5.21m - Alexander Pettigrew - 2003 | 5.21m - Alexander Pettigrew - 2003 | 5.21m - Alexander Pettigrew - 2003 | 5.21m - Alexander Pettigrew - 2003 |
@@ -159,11 +160,11 @@ The two tables at the end list every record set at the 24/25, 25/26 and 26/27 me
 | 400m | 1:07.10 - R Junor - 1995 | 1:07.10 - R Junor - 1995 | 1:07.10 - R Junor - 1995 | 1:07.10 - R Junor - 1995 |
 | 800m | 2:29.50 - Jenny Blundell - 2004 | 2:29.50 - Jenny Blundell - 2004 | 2:29.50 - Jenny Blundell - 2004 | 2:29.50 - Jenny Blundell - 2004 |
 | 1500m | 5:01.90 - Jenny Blundell - 2004 | 5:01.90 - Jenny Blundell - 2004 | 5:01.90 - Jenny Blundell - 2004 | 5:01.90 - Jenny Blundell - 2004 |
-| 1100m Walk | 5:38.10 - Eliza DeLaine - 2011 | 🎉 5:27.10 - Stella Wade - 2024 | 5:27.10 - Stella Wade - 2024 | 5:27.10 - Stella Wade - 2024 |
-| 80m Hurdles (60cm) | 15.15 - Meredith Lee - 2022 | 15.15 - Meredith Lee - 2022 | 🎉 14.55 - Emily Wigham - 2025 | 14.55 - Emily Wigham - 2025 |
+| 1100m Walk | 5:38.10 - Eliza DeLaine - 2011 | 🎉 [5:27.10](http://www.littlearesults.com/Data/2024/17_NMZ/241129F141.htm) - Stella Wade - 2024 | 5:27.10 - Stella Wade - 2024 | 5:27.10 - Stella Wade - 2024 |
+| 80m Hurdles (60cm) | 15.15 - Meredith Lee - 2022 | 15.15 - Meredith Lee - 2022 | 🎉 [14.55](https://liveresults.nswathletics.org.au/meets/59284/events/individual/2165788) - Emily Wigham - 2025 | 14.55 - Emily Wigham - 2025 |
 | Shot Put (2kg) | 10.79m - B Johnson - 1995 | 10.79m - B Johnson - 1995 | 10.79m - B Johnson - 1995 | 10.79m - B Johnson - 1995 |
-| Discus (500g) | 30.41m - Imogen Connell - 2023 | 30.41m - Imogen Connell - 2023 | 30.41m - Imogen Connell - 2023 | 🎉 32.00m - Hannah Taganesia - 2026 |
-| Javelin (400g) | 20.95m - Natasha Fairhall - 2016 | 20.95m - Natasha Fairhall - 2016 | 20.95m - Natasha Fairhall - 2016 | 🎉 22.65m - Hannah Taganesia - 2026 |
+| Discus (500g) | 30.41m - Imogen Connell - 2023 | 30.41m - Imogen Connell - 2023 | 30.41m - Imogen Connell - 2023 | 🎉 [32.00m](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958738) - Hannah Taganesia - 2026 |
+| Javelin (400g) | 20.95m - Natasha Fairhall - 2016 | 20.95m - Natasha Fairhall - 2016 | 20.95m - Natasha Fairhall - 2016 | 🎉 [22.65m](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958721) - Hannah Taganesia - 2026 |
 | High Jump | 1.40m - C Mortleman - 1989 | 1.40m - C Mortleman - 1989 | 1.40m - C Mortleman - 1989 | 1.40m - C Mortleman - 1989 |
 | Long Jump | 4.74m - Sienna Bond - 2015 | 4.74m - Sienna Bond - 2015 | 4.74m - Sienna Bond - 2015 | 4.74m - Sienna Bond - 2015 |
 | Triple Jump | 9.61m - Sienna Bond - 2015 | 9.61m - Sienna Bond - 2015 | 9.61m - Sienna Bond - 2015 | 9.61m - Sienna Bond - 2015 |
@@ -195,7 +196,7 @@ The two tables at the end list every record set at the 24/25, 25/26 and 26/27 me
 | 400m | 1:05.18 - Eliza Harvey - 2012 | 1:05.18 - Eliza Harvey - 2012 | 1:05.18 - Eliza Harvey - 2012 | 1:05.18 - Eliza Harvey - 2012 |
 | 800m | 2:27.80 - Janine Liversage - 2004 | 2:27.80 - Janine Liversage - 2004 | 2:27.80 - Janine Liversage - 2004 | 2:27.80 - Janine Liversage - 2004 |
 | 1500m | 4:58.70 - Jenny Blundell - 2005 | 4:58.70 - Jenny Blundell - 2005 | 4:58.70 - Jenny Blundell - 2005 | 4:58.70 - Jenny Blundell - 2005 |
-| 1500m Walk | 7:31.80 - Jessica Bennett - 2003 | 7:31.80 - Jessica Bennett - 2003 | 🎉 7:21.70 - LilyEve Everson - 2025 | 7:21.70 - LilyEve Everson - 2025 |
+| 1500m Walk | 7:31.80 - Jessica Bennett - 2003 | 7:31.80 - Jessica Bennett - 2003 | 🎉 [7:21.70](https://liveresults.nswathletics.org.au/meets/59284/events/individual/2165389) - LilyEve Everson - 2025 | 7:21.70 - LilyEve Everson - 2025 |
 | 80m Hurdles (68cm) | 13.61 - Catherine Mikan - 2019 | 13.61 - Catherine Mikan - 2019 | 13.61 - Catherine Mikan - 2019 | 13.61 - Catherine Mikan - 2019 |
 | Shot Put (2kg) | 13.18m - Chiara Lillis - 2015 | 13.18m - Chiara Lillis - 2015 | 13.18m - Chiara Lillis - 2015 | 13.18m - Chiara Lillis - 2015 |
 | Discus (750g) | 36.97m - Kristina Moore - 2011 | 36.97m - Kristina Moore - 2011 | 36.97m - Kristina Moore - 2011 | 36.97m - Kristina Moore - 2011 |
@@ -216,13 +217,13 @@ The two tables at the end list every record set at the 24/25, 25/26 and 26/27 me
 | 3000m | 9:57.80 - Jack Stapleton - 2007 | 9:57.80 - Jack Stapleton - 2007 | 9:57.80 - Jack Stapleton - 2007 | 9:57.80 - Jack Stapleton - 2007 |
 | 1500m Walk | 7:17.30 - Jordan Mulhearn - 2005 | 7:17.30 - Jordan Mulhearn - 2005 | 7:17.30 - Jordan Mulhearn - 2005 | 7:17.30 - Jordan Mulhearn - 2005 |
 | 80m Hurdles (76cm) | 12.70 - M Crooks - 1997 | — | — | — |
-| 90m Hurdles (76cm) | — | 🎉 15.91 - Josh Jones - 2024 | 🎉 15.79 - Max Williamson - 2025 | 🎉 15.23 - Nicholas Fijan - 2026 |
+| 90m Hurdles (76cm) | — | 🎉 [15.91](http://www.littlearesults.com/Data/2024/17_NMZ/241129F080.htm) - Josh Jones - 2024 | 🎉 [15.79](https://liveresults.nswathletics.org.au/meets/59284/events/individual/2165605) - Max Williamson - 2025 | 🎉 [15.23](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958768) - Nicholas Fijan - 2026 |
 | 200m Hurdles (68cm) | 27.80 - T Spencer - 1998 | — | — | — |
-| 200m Hurdles (76cm) | — | 🎉 31.90 - Raff Oppedisano - 2024 | 🎉 30.76 - Max Williamson - 2025 | 🎉 29.25 - Nicholas Fijan - 2026 |
+| 200m Hurdles (76cm) | — | 🎉 [31.90](http://www.littlearesults.com/Data/2024/17_NMZ/241129F088.htm) - Raff Oppedisano - 2024 | 🎉 [30.76](https://liveresults.nswathletics.org.au/meets/59284/events/individual/2165727) - Max Williamson - 2025 | 🎉 [29.25](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958641) - Nicholas Fijan - 2026 |
 | Shot Put (3kg) | 15.96m - A Tee - 1997 | 15.96m - A Tee - 1997 | 15.96m - A Tee - 1997 | 15.96m - A Tee - 1997 |
 | Discus (750g) | 56.15m - Michael Ajaka - 2019 | 56.15m - Michael Ajaka - 2019 | 56.15m - Michael Ajaka - 2019 | 56.15m - Michael Ajaka - 2019 |
 | Javelin (600g) | 39.48m - Dean Milroy - 2003 | 39.48m - Dean Milroy - 2003 | 39.48m - Dean Milroy - 2003 | 39.48m - Dean Milroy - 2003 |
-| High Jump | 1.69m - Morgan Paterson - 2008 | 1.69m - Morgan Paterson - 2008 | 🎉 1.70m - Finn Leivesley - 2025 | 1.70m - Finn Leivesley - 2025 |
+| High Jump | 1.69m - Morgan Paterson - 2008 | 1.69m - Morgan Paterson - 2008 | 🎉 [1.70m](https://liveresults.nswathletics.org.au/meets/59284/events/individual/2165836) - Finn Leivesley - 2025 | 1.70m - Finn Leivesley - 2025 |
 | Long Jump | 5.89m - Alexander Pettigrew - 2005 | 5.89m - Alexander Pettigrew - 2005 | 5.89m - Alexander Pettigrew - 2005 | 5.89m - Alexander Pettigrew - 2005 |
 | Triple Jump | 11.65m - Alec Diamond - 2009 | 11.65m - Alec Diamond - 2009 | 11.65m - Alec Diamond - 2009 | 11.65m - Alec Diamond - 2009 |
 
@@ -239,7 +240,7 @@ The two tables at the end list every record set at the 24/25, 25/26 and 26/27 me
 | 1500m Walk | 7:03.00 - Sophie Polkinghorne - 2022 | 7:03.00 - Sophie Polkinghorne - 2022 | 7:03.00 - Sophie Polkinghorne - 2022 | 7:03.00 - Sophie Polkinghorne - 2022 |
 | 80m Hurdles (76cm) | 12.90 - Courtney Cross - 2006 | 12.90 - Courtney Cross - 2006 | 12.90 - Courtney Cross - 2006 | 12.90 - Courtney Cross - 2006 |
 | 200m Hurdles (68cm) | 29.52 - Annika Lynch - 2016 | — | — | — |
-| 200m Hurdles (76cm) | — | 🎉 32.30 - Madison Tabrett - 2024 | 🎉 32.14 - Bree Madigan Wong - 2025 | 32.14 - Bree Madigan Wong - 2025 |
+| 200m Hurdles (76cm) | — | 🎉 [32.30](http://www.littlearesults.com/Data/2024/17_NMZ/241129F087.htm) - Madison Tabrett - 2024 | 🎉 [32.14](https://liveresults.nswathletics.org.au/meets/59284/events/individual/2165555) - Bree Madigan Wong - 2025 | 32.14 - Bree Madigan Wong - 2025 |
 | Shot Put (3kg) | 11.78m - Kristina Moore - 2012 | 11.78m - Kristina Moore - 2012 | 11.78m - Kristina Moore - 2012 | 11.78m - Kristina Moore - 2012 |
 | Discus (750g) | 39.68m - S Vale - 2000 | 39.68m - S Vale - 2000 | 39.68m - S Vale - 2000 | 39.68m - S Vale - 2000 |
 | Javelin (400g) | 35.85m - Kate Collett - 2013 | 35.85m - Kate Collett - 2013 | 35.85m - Kate Collett - 2013 | 35.85m - Kate Collett - 2013 |
@@ -259,14 +260,14 @@ The two tables at the end list every record set at the 24/25, 25/26 and 26/27 me
 | 3000m | 9:40.10 - Harrison Wade - 2013 | 9:40.10 - Harrison Wade - 2013 | 9:40.10 - Harrison Wade - 2013 | 9:40.10 - Harrison Wade - 2013 |
 | 1500m Walk | 6:51.30 - A Rutter - 2000 | 6:51.30 - A Rutter - 2000 | 6:51.30 - A Rutter - 2000 | 6:51.30 - A Rutter - 2000 |
 | 90m Hurdles (76cm) | 12.80 - William Richardsom - 2009 | — | — | — |
-| 100m Hurdles (76cm) | — | 🎉 15.42 - Alexander Song - 2024 | 15.42 - Alexander Song - 2024 | 15.42 - Alexander Song - 2024 |
+| 100m Hurdles (76cm) | — | 🎉 [15.42](http://www.littlearesults.com/Data/2024/17_NMZ/241129F082.htm) - Alexander Song - 2024 | 15.42 - Alexander Song - 2024 | 15.42 - Alexander Song - 2024 |
 | 200m Hurdles (76cm) | 26.60 - C Birdsall - 1996 | — | — | — |
-| 300m Hurdles (76cm) | — | 🎉 45.84 - Thomas Eaton - 2024 | 45.84 - Thomas Eaton - 2024 | 🎉 45.75 - Max Williamson - 2026 |
+| 300m Hurdles (76cm) | — | 🎉 [45.84](http://www.littlearesults.com/Data/2024/17_NMZ/241129F090.htm) - Thomas Eaton - 2024 | 45.84 - Thomas Eaton - 2024 | 🎉 [45.75](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958643) - Max Williamson - 2026 |
 | Shot Put (3kg) | 15.94m - Daniel Menin - 2016 | — | — | — |
-| Shot Put (4kg) | — | 🎉 10.75m - Alfa Tai - 2024 | 10.75m - Alfa Tai - 2024 | 🎉 13.07m - Deyron Dela Cruz - 2026 |
+| Shot Put (4kg) | — | 🎉 [10.75m](http://www.littlearesults.com/Data/2024/17_NMZ/241129F236.htm) - Alfa Tai - 2024 | 10.75m - Alfa Tai - 2024 | 🎉 [13.07m](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958723) - Deyron Dela Cruz - 2026 |
 | Discus (1kg) | 52.84m - Nicholas Frost - 2013 | 52.84m - Nicholas Frost - 2013 | 52.84m - Nicholas Frost - 2013 | 52.84m - Nicholas Frost - 2013 |
 | Javelin (600g) | 46.08m - Matthew McVey - 2013 | — | — | — |
-| Javelin (700g) | — | 🎉 33.07m - Aryan Bharati - 2024 | 33.07m - Aryan Bharati - 2024 | 33.07m - Aryan Bharati - 2024 |
+| Javelin (700g) | — | 🎉 [33.07m](http://www.littlearesults.com/Data/2024/17_NMZ/241129F248.htm) - Aryan Bharati - 2024 | 33.07m - Aryan Bharati - 2024 | 33.07m - Aryan Bharati - 2024 |
 | High Jump | 1.83m - Morgan Paterson - 2009 | 1.83m - Morgan Paterson - 2009 | 1.83m - Morgan Paterson - 2009 | 1.83m - Morgan Paterson - 2009 |
 | Long Jump | 6.08m - J Robinson - 1989 | 6.08m - J Robinson - 1989 | 6.08m - J Robinson - 1989 | 6.08m - J Robinson - 1989 |
 | Triple Jump | 12.62m - Morgan Paterson - 2009 | 12.62m - Morgan Paterson - 2009 | 12.62m - Morgan Paterson - 2009 | 12.62m - Morgan Paterson - 2009 |
@@ -283,16 +284,16 @@ The two tables at the end list every record set at the 24/25, 25/26 and 26/27 me
 | 3000m | 10:45.98 - Aliyah Bennett - 2023 | 10:45.98 - Aliyah Bennett - 2023 | 10:45.98 - Aliyah Bennett - 2023 | 10:45.98 - Aliyah Bennett - 2023 |
 | 1500m Walk | 6:51.26 - Soph Polkinghorne - 2023 | 6:51.26 - Soph Polkinghorne - 2023 | 6:51.26 - Soph Polkinghorne - 2023 | 6:51.26 - Soph Polkinghorne - 2023 |
 | 80m Hurdles (76cm) | 12.50 - S Gabrael - 1996 | — | — | — |
-| 90m Hurdles (76cm) | — | 🎉 15.95 - Jacqueline Pawsey - 2024 | 🎉 15.19 - Olivia Toshack - 2025 | 15.19 - Olivia Toshack - 2025 |
+| 90m Hurdles (76cm) | — | 🎉 [15.95](http://www.littlearesults.com/Data/2024/17_NMZ/241129F081.htm) - Jacqueline Pawsey - 2024 | 🎉 [15.19](https://liveresults.nswathletics.org.au/meets/59284/events/individual/2165628) - Olivia Toshack - 2025 | 15.19 - Olivia Toshack - 2025 |
 | 200m Hurdles (76cm) | 28.50 - Jana Pittman - 1996 | — | — | — |
-| 300m Hurdles (76cm) | — | 🎉 52.67 - Jacqueline Pawsey - 2024 | 🎉 48.43 - Olivia Toshack - 2025 | 48.43 - Olivia Toshack - 2025 |
+| 300m Hurdles (76cm) | — | 🎉 [52.67](http://www.littlearesults.com/Data/2024/17_NMZ/241129F089.htm) - Jacqueline Pawsey - 2024 | 🎉 [48.43](https://liveresults.nswathletics.org.au/meets/59284/events/individual/2165663) - Olivia Toshack - 2025 | 48.43 - Olivia Toshack - 2025 |
 | Shot Put (3kg) | 12.48m - B Johnson - 1998 | 12.48m - B Johnson - 1998 | 12.48m - B Johnson - 1998 | 12.48m - B Johnson - 1998 |
 | Discus (1kg) | 37.46m - Kristina Moore - 2013 | 37.46m - Kristina Moore - 2013 | 37.46m - Kristina Moore - 2013 | 37.46m - Kristina Moore - 2013 |
 | Javelin (400g) | 37.85m - Kate Peterson - 2016 | — | — | — |
-| Javelin (500g) | — | 🎉 21.11m - Hannah Lambert - 2024 | 🎉 24.81m - Claire Wang - 2025 | 🎉 29.41m - Pippa Wang - 2026 |
+| Javelin (500g) | — | 🎉 [21.11m](http://www.littlearesults.com/Data/2024/17_NMZ/241129F247.htm) - Hannah Lambert - 2024 | 🎉 [24.81m](https://liveresults.nswathletics.org.au/meets/59284/events/individual/2165519) - Claire Wang - 2025 | 🎉 [29.41m](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958446) - Pippa Wang - 2026 |
 | High Jump | 1.65m - Amy Pejkovic - 2006 | 1.65m - Amy Pejkovic - 2006 | 1.65m - Amy Pejkovic - 2006 | 1.65m - Amy Pejkovic - 2006 |
 | Long Jump | 5.38m - Courtney Cross - 2007 | 5.38m - Courtney Cross - 2007 | 5.38m - Courtney Cross - 2007 | 5.38m - Courtney Cross - 2007 |
-| Triple Jump | 11.48m - Annika Lynch - 2017 | 🎉 11.49m - Hannah Lambert - 2024 | 11.49m - Hannah Lambert - 2024 | 11.49m - Hannah Lambert - 2024 |
+| Triple Jump | 11.48m - Annika Lynch - 2017 | 🎉 [11.49m](http://www.littlearesults.com/Data/2024/17_NMZ/241129F195.htm) - Hannah Lambert - 2024 | 11.49m - Hannah Lambert - 2024 | 11.49m - Hannah Lambert - 2024 |
 
 ## 15s Boys
 
@@ -311,7 +312,7 @@ The two tables at the end list every record set at the 24/25, 25/26 and 26/27 me
 | Discus (1kg) | 59.12m - Nicholas Frost - 2014 | 59.12m - Nicholas Frost - 2014 | 59.12m - Nicholas Frost - 2014 | 59.12m - Nicholas Frost - 2014 |
 | Javelin (700g) | 54.20m - Daniel Menin - 2017 | 54.20m - Daniel Menin - 2017 | 54.20m - Daniel Menin - 2017 | 54.20m - Daniel Menin - 2017 |
 | High Jump | 1.90m - Joshua Baddock - 2013 | 1.90m - Joshua Baddock - 2013 | 1.90m - Joshua Baddock - 2013 | 1.90m - Joshua Baddock - 2013 |
-| Long Jump | 6.51m - Morgan Paterson - 2010 | 6.51m - Morgan Paterson - 2010 | 🎉 6.64m - Alexander Song - 2025 | 6.64m - Alexander Song - 2025 |
+| Long Jump | 6.51m - Morgan Paterson - 2010 | 6.51m - Morgan Paterson - 2010 | 🎉 [6.64m](https://liveresults.nswathletics.org.au/meets/59284/events/individual/2165714) - Alexander Song - 2025 | 6.64m - Alexander Song - 2025 |
 | Triple Jump | 13.36m - Cameron Pappas - 2010 | 13.36m - Cameron Pappas - 2010 | 13.36m - Cameron Pappas - 2010 | 13.36m - Cameron Pappas - 2010 |
 
 ## 15s Girls
@@ -322,11 +323,11 @@ The two tables at the end list every record set at the 24/25, 25/26 and 26/27 me
 | 200m | 25.70 - A Attenborough - 2002 | 25.70 - A Attenborough - 2002 | 25.70 - A Attenborough - 2002 | 25.70 - A Attenborough - 2002 |
 | 400m | 59.80 - Erin Blundell - 2010 | 59.80 - Erin Blundell - 2010 | 59.80 - Erin Blundell - 2010 | 59.80 - Erin Blundell - 2010 |
 | 800m | 2:15.80 - M Wilson - 1989 | 2:15.80 - M Wilson - 1989 | 2:15.80 - M Wilson - 1989 | 2:15.80 - M Wilson - 1989 |
-| 1500m | 4:52.40 - Courtney Chamberlain - 2009 | 🎉 4:49.99 - Aliyah Bennett - 2024 | 4:49.99 - Aliyah Bennett - 2024 | 4:49.99 - Aliyah Bennett - 2024 |
-| 3000m | 10:42.00 - A Coyle - 1995 | 🎉 10:38.53 - Sophie Polkinghorne - 2024 | 10:38.53 - Sophie Polkinghorne - 2024 | 10:38.53 - Sophie Polkinghorne - 2024 |
-| 1500m Walk | 6:50.79 - Samantha Brown - 2015 | 🎉 6:47.87 - Sophie Polkinghorne - 2024 | 6:47.87 - Sophie Polkinghorne - 2024 | 6:47.87 - Sophie Polkinghorne - 2024 |
+| 1500m | 4:52.40 - Courtney Chamberlain - 2009 | 🎉 [4:49.99](http://www.littlearesults.com/Data/2024/17_NMZ/241129F125.htm) - Aliyah Bennett - 2024 | 4:49.99 - Aliyah Bennett - 2024 | 4:49.99 - Aliyah Bennett - 2024 |
+| 3000m | 10:42.00 - A Coyle - 1995 | 🎉 [10:38.53](http://www.littlearesults.com/Data/2024/17_NMZ/241129F133.htm) - Sophie Polkinghorne - 2024 | 10:38.53 - Sophie Polkinghorne - 2024 | 10:38.53 - Sophie Polkinghorne - 2024 |
+| 1500m Walk | 6:50.79 - Samantha Brown - 2015 | 🎉 [6:47.87](http://www.littlearesults.com/Data/2024/17_NMZ/241129F149.htm) - Sophie Polkinghorne - 2024 | 6:47.87 - Sophie Polkinghorne - 2024 | 6:47.87 - Sophie Polkinghorne - 2024 |
 | 90m Hurdles (76cm) | 13.30 - Melissa Farrington - 2009 | 13.30 - Melissa Farrington - 2009 | 13.30 - Melissa Farrington - 2009 | 13.30 - Melissa Farrington - 2009 |
-| 300m Hurdles (76cm) | 48.44 - Nicolet D'Onofrio - 2016 | 48.44 - Nicolet D'Onofrio - 2016 | 48.44 - Nicolet D'Onofrio - 2016 | 🎉 47.09 - Olivia Toshack - 2026 |
+| 300m Hurdles (76cm) | 48.44 - Nicolet D'Onofrio - 2016 | 48.44 - Nicolet D'Onofrio - 2016 | 48.44 - Nicolet D'Onofrio - 2016 | 🎉 [47.09](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958644) - Olivia Toshack - 2026 |
 | Shot Put (3kg) | 13.62m - B Johnson - 1999 | 13.62m - B Johnson - 1999 | 13.62m - B Johnson - 1999 | 13.62m - B Johnson - 1999 |
 | Discus (1kg) | 38.82m - Kristina Moore - 2014 | 38.82m - Kristina Moore - 2014 | 38.82m - Kristina Moore - 2014 | 38.82m - Kristina Moore - 2014 |
 | Javelin (500g) | 38.62m - Amie Bowrey - 2016 | 38.62m - Amie Bowrey - 2016 | 38.62m - Amie Bowrey - 2016 | 38.62m - Amie Bowrey - 2016 |
@@ -338,43 +339,43 @@ The two tables at the end list every record set at the 24/25, 25/26 and 26/27 me
 
 | Event | 23/24 | 24/25 | 25/26 | 26/27 |
 |---|:-:|:-:|:-:|:-:|
-| 100m | ✓ | 🎉 12.42 - Ratu Viliame Lewanavanua - 2024 | 12.42 - Ratu Viliame Lewanavanua - 2024 | 🎉 12.05 - Marcus Bosnic - 2026 |
-| 200m | ✓ | 🎉 25.27 - Ratu Viliame Lewanavanua - 2024 | 🎉 24.61 - Jamie Kastelan - 2025 | 🎉 23.60 - Michael Kolosakas - 2026 |
-| 400m | ✓ | 🎉 56.84 - Matteo Shipman - 2024 | 🎉 54.62 - Charlie Watkins - 2025 | 54.62 - Charlie Watkins - 2025 |
-| 800m | ✓ | 🎉 2:06.56 - Matteo Shipman - 2024 | 2:06.56 - Matteo Shipman - 2024 | 2:06.56 - Matteo Shipman - 2024 |
-| 1500m | ✓ | 🎉 5:14.42 - Michael Perry - 2024 | 5:14.42 - Michael Perry - 2024 | 🎉 4:41.86 - Beau Snashall - 2026 |
-| 3000m | ✓ | 🎉 11:31.04 - Christopher Nilon - 2024 | 11:31.04 - Christopher Nilon - 2024 | 11:31.04 - Christopher Nilon - 2024 |
-| 1500m Walk | ✓ | 🎉 6:52.16 - Christopher Nilon - 2024 | 6:52.16 - Christopher Nilon - 2024 | 6:52.16 - Christopher Nilon - 2024 |
-| 110m Hurdles (76cm) | ✓ | 🎉 15.64 - Samuel Price - 2024 | 15.64 - Samuel Price - 2024 | 🎉 15.09 - Kyan Seale - 2026 |
+| 100m | ✓ | 🎉 [12.42](http://www.littlearesults.com/Data/2024/17_NMZ/241129F324.htm) - Ratu Viliame Lewanavanua - 2024 | 12.42 - Ratu Viliame Lewanavanua - 2024 | 🎉 [12.05](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958545) - Marcus Bosnic - 2026 |
+| 200m | ✓ | 🎉 [25.27](http://www.littlearesults.com/Data/2024/17_NMZ/241129F326.htm) - Ratu Viliame Lewanavanua - 2024 | 🎉 [24.61](https://liveresults.nswathletics.org.au/meets/59284/events/individual/2165449) - Jamie Kastelan - 2025 | 🎉 [23.60](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958618) - Michael Kolosakas - 2026 |
+| 400m | ✓ | 🎉 [56.84](http://www.littlearesults.com/Data/2024/17_NMZ/241129F330.htm) - Matteo Shipman - 2024 | 🎉 [54.62](https://liveresults.nswathletics.org.au/meets/59284/events/individual/2165481) - Charlie Watkins - 2025 | 54.62 - Charlie Watkins - 2025 |
+| 800m | ✓ | 🎉 [2:06.56](http://www.littlearesults.com/Data/2024/17_NMZ/241129F334.htm) - Matteo Shipman - 2024 | 2:06.56 - Matteo Shipman - 2024 | 2:06.56 - Matteo Shipman - 2024 |
+| 1500m | ✓ | 🎉 [5:14.42](http://www.littlearesults.com/Data/2024/17_NMZ/241129F336.htm) - Michael Perry - 2024 | 5:14.42 - Michael Perry - 2024 | 🎉 [4:41.86](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958495) - Beau Snashall - 2026 |
+| 3000m | ✓ | 🎉 [11:31.04](http://www.littlearesults.com/Data/2024/17_NMZ/241129F340.htm) - Christopher Nilon - 2024 | 11:31.04 - Christopher Nilon - 2024 | 11:31.04 - Christopher Nilon - 2024 |
+| 1500m Walk | ✓ | 🎉 [6:52.16](http://www.littlearesults.com/Data/2024/17_NMZ/241129F338.htm) - Christopher Nilon - 2024 | 6:52.16 - Christopher Nilon - 2024 | 6:52.16 - Christopher Nilon - 2024 |
+| 110m Hurdles (76cm) | ✓ | 🎉 [15.64](http://www.littlearesults.com/Data/2024/17_NMZ/241129F328.htm) - Samuel Price - 2024 | 15.64 - Samuel Price - 2024 | 🎉 [15.09](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958774) - Kyan Seale - 2026 |
 | 300m Hurdles (76cm) | ✓ | — | — | — |
-| 400m Hurdles (76cm) | — | ✓ | 🎉 59.25 - Charlie Watkins - 2025 | 59.25 - Charlie Watkins - 2025 |
-| Shot Put (5kg) | ✓ | 🎉 12.20m - Samuel Price - 2024 | 12.20m - Samuel Price - 2024 | 12.20m - Samuel Price - 2024 |
-| Discus (1.5kg) | ✓ | 🎉 38.48m - Samuel Price - 2024 | 38.48m - Samuel Price - 2024 | 38.48m - Samuel Price - 2024 |
-| Javelin (700g) | ✓ | 🎉 45.05m - Brenden Kim - 2024 | 45.05m - Brenden Kim - 2024 | 45.05m - Brenden Kim - 2024 |
-| High Jump | ✓ | 🎉 1.81m - Ratu Viliame Lewanavanua - 2024 | 1.81m - Ratu Viliame Lewanavanua - 2024 | 🎉 1.82m - Kyan Seale - 2026 |
-| Long Jump | ✓ | 🎉 6.54m - Ratu Viliame Lewanavanua - 2024 | 6.54m - Ratu Viliame Lewanavanua - 2024 | 6.54m - Ratu Viliame Lewanavanua - 2024 |
-| Triple Jump | ✓ | 🎉 12.89m - Ratu Viliame Lewanavanua - 2024 | 12.89m - Ratu Viliame Lewanavanua - 2024 | 12.89m - Ratu Viliame Lewanavanua - 2024 |
+| 400m Hurdles (76cm) | — | ✓ | 🎉 [59.25](https://liveresults.nswathletics.org.au/meets/59284/events/individual/2165545) - Charlie Watkins - 2025 | 59.25 - Charlie Watkins - 2025 |
+| Shot Put (5kg) | ✓ | 🎉 [12.20m](http://www.littlearesults.com/Data/2024/17_NMZ/241129F352.htm) - Samuel Price - 2024 | 12.20m - Samuel Price - 2024 | 12.20m - Samuel Price - 2024 |
+| Discus (1.5kg) | ✓ | 🎉 [38.48m](http://www.littlearesults.com/Data/2024/17_NMZ/241129F348.htm) - Samuel Price - 2024 | 38.48m - Samuel Price - 2024 | 38.48m - Samuel Price - 2024 |
+| Javelin (700g) | ✓ | 🎉 [45.05m](http://www.littlearesults.com/Data/2024/17_NMZ/241129F350.htm) - Brenden Kim - 2024 | 45.05m - Brenden Kim - 2024 | 45.05m - Brenden Kim - 2024 |
+| High Jump | ✓ | 🎉 [1.81m](http://www.littlearesults.com/Data/2024/17_NMZ/241129F342.htm) - Ratu Viliame Lewanavanua - 2024 | 1.81m - Ratu Viliame Lewanavanua - 2024 | 🎉 [1.82m](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958724) - Kyan Seale - 2026 |
+| Long Jump | ✓ | 🎉 [6.54m](http://www.littlearesults.com/Data/2024/17_NMZ/241129F344.htm) - Ratu Viliame Lewanavanua - 2024 | 6.54m - Ratu Viliame Lewanavanua - 2024 | 6.54m - Ratu Viliame Lewanavanua - 2024 |
+| Triple Jump | ✓ | 🎉 [12.89m](http://www.littlearesults.com/Data/2024/17_NMZ/241129F346.htm) - Ratu Viliame Lewanavanua - 2024 | 12.89m - Ratu Viliame Lewanavanua - 2024 | 12.89m - Ratu Viliame Lewanavanua - 2024 |
 
 ## 16s Girls
 
 | Event | 23/24 | 24/25 | 25/26 | 26/27 |
 |---|:-:|:-:|:-:|:-:|
-| 100m | ✓ | 🎉 14.64 - Kara Hazon - 2024 | 14.64 - Kara Hazon - 2024 | 🎉 12.50 - Olivia Loring - 2026 |
-| 200m | ✓ | 🎉 29.38 - Chiara Ewing - 2024 | 29.38 - Chiara Ewing - 2024 | 🎉 27.58 - Sienna Wade - 2026 |
-| 400m | ✓ | ✓ | 🎉 1:17.35 - Lily Jin - 2025 | 🎉 1:00.47 - Sienna Wade - 2026 |
-| 800m | ✓ | ✓ | 🎉 2:24.02 - Sophie Polkinghorne - 2025 | 🎉 2:22.35 - Sienna Wade - 2026 |
-| 1500m | ✓ | ✓ | 🎉 5:03.93 - Sophie Polkinghorne - 2025 | 🎉 4:54.09 - Sienna Wade - 2026 |
-| 3000m | ✓ | 🎉 11:28.80 - Jessica Loring - 2024 | 11:28.80 - Jessica Loring - 2024 | 🎉 10:43.30 - Sienna Wade - 2026 |
-| 1500m Walk | ✓ | 🎉 7:14.24 - Jessica Loring - 2024 | 🎉 6:46.97 - Sophie Polkinghorne - 2025 | 6:46.97 - Sophie Polkinghorne - 2025 |
-| 100m Hurdles (76cm) | ✓ | ✓ | 🎉 18.42 - Elina Setsiripaiboon - 2025 | 🎉 17.33 - Alice Truong - 2026 |
+| 100m | ✓ | 🎉 [14.64](http://www.littlearesults.com/Data/2024/17_NMZ/241129F323.htm) - Kara Hazon - 2024 | 14.64 - Kara Hazon - 2024 | 🎉 [12.50](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958543) - Olivia Loring - 2026 |
+| 200m | ✓ | 🎉 [29.38](http://www.littlearesults.com/Data/2024/17_NMZ/241129F325.htm) - Chiara Ewing - 2024 | 29.38 - Chiara Ewing - 2024 | 🎉 [27.58](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958752) - Sienna Wade - 2026 |
+| 400m | ✓ | ✓ | 🎉 [1:17.35](https://liveresults.nswathletics.org.au/meets/59284/events/individual/2165579) - Lily Jin - 2025 | 🎉 [1:00.47](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958564) - Sienna Wade - 2026 |
+| 800m | ✓ | ✓ | 🎉 [2:24.02](https://liveresults.nswathletics.org.au/meets/59284/events/individual/2165386) - Sophie Polkinghorne - 2025 | 🎉 [2:22.35](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958592) - Sienna Wade - 2026 |
+| 1500m | ✓ | ✓ | 🎉 [5:03.93](https://liveresults.nswathletics.org.au/meets/59284/events/individual/2165660) - Sophie Polkinghorne - 2025 | 🎉 [4:54.09](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958494) - Sienna Wade - 2026 |
+| 3000m | ✓ | 🎉 [11:28.80](http://www.littlearesults.com/Data/2024/17_NMZ/241129F339.htm) - Jessica Loring - 2024 | 11:28.80 - Jessica Loring - 2024 | 🎉 [10:43.30](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958648) - Sienna Wade - 2026 |
+| 1500m Walk | ✓ | 🎉 [7:14.24](http://www.littlearesults.com/Data/2024/17_NMZ/241129F337.htm) - Jessica Loring - 2024 | 🎉 [6:46.97](https://liveresults.nswathletics.org.au/meets/59284/events/individual/2165525) - Sophie Polkinghorne - 2025 | 6:46.97 - Sophie Polkinghorne - 2025 |
+| 100m Hurdles (76cm) | ✓ | ✓ | 🎉 [18.42](https://liveresults.nswathletics.org.au/meets/59284/events/individual/2165396) - Elina Setsiripaiboon - 2025 | 🎉 [17.33](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958772) - Alice Truong - 2026 |
 | 300m Hurdles (76cm) | ✓ | — | — | — |
-| 400m Hurdles (76cm) | — | 🎉 1:26.59 - Ainsley Alexander - 2024 | 1:26.59 - Ainsley Alexander - 2024 | 🎉 1:11.04 - MiaRose Everson - 2026 |
-| Shot Put (3kg) | ✓ | 🎉 12.11m - Mikayla Duncombe - 2024 | 12.11m - Mikayla Duncombe - 2024 | 12.11m - Mikayla Duncombe - 2024 |
-| Discus (1kg) | ✓ | 🎉 35.63m - Mikayla Duncombe - 2024 | 35.63m - Mikayla Duncombe - 2024 | 35.63m - Mikayla Duncombe - 2024 |
-| Javelin (500g) | ✓ | 🎉 31.05m - Layla Tawbe - 2024 | 31.05m - Layla Tawbe - 2024 | 31.05m - Layla Tawbe - 2024 |
-| High Jump | ✓ | 🎉 1.25m - Zoe Connell - 2024 | 🎉 1.50m - Nisini Rajapaksha Mudiyanse - 2025 | 1.50m - Nisini Rajapaksha Mudiyanse - 2025 |
-| Long Jump | ✓ | 🎉 4.52m - Lisara Seneviratne - 2024 | 🎉 4.53m - Nisini Rajapaksha Mudiyanse - 2025 | 🎉 5.59m - Olivia Loring - 2026 |
-| Triple Jump | ✓ | 🎉 10.02m - Lisara Seneviratne - 2024 | 🎉 10.41m - Nisini Rajapaksha Mudiyanse - 2025 | 🎉 12.28m - Olivia Loring - 2026 |
+| 400m Hurdles (76cm) | — | 🎉 [1:26.59](http://www.littlearesults.com/Data/2024/17_NMZ/241129F331.htm) - Ainsley Alexander - 2024 | 1:26.59 - Ainsley Alexander - 2024 | 🎉 [1:11.04](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958562) - MiaRose Everson - 2026 |
+| Shot Put (3kg) | ✓ | 🎉 [12.11m](http://www.littlearesults.com/Data/2024/17_NMZ/241129F351.htm) - Mikayla Duncombe - 2024 | 12.11m - Mikayla Duncombe - 2024 | 12.11m - Mikayla Duncombe - 2024 |
+| Discus (1kg) | ✓ | 🎉 [35.63m](http://www.littlearesults.com/Data/2024/17_NMZ/241129F347.htm) - Mikayla Duncombe - 2024 | 35.63m - Mikayla Duncombe - 2024 | 35.63m - Mikayla Duncombe - 2024 |
+| Javelin (500g) | ✓ | 🎉 [31.05m](http://www.littlearesults.com/Data/2024/17_NMZ/241129F349.htm) - Layla Tawbe - 2024 | 31.05m - Layla Tawbe - 2024 | 31.05m - Layla Tawbe - 2024 |
+| High Jump | ✓ | 🎉 [1.25m](http://www.littlearesults.com/Data/2024/17_NMZ/241129F341.htm) - Zoe Connell - 2024 | 🎉 [1.50m](https://liveresults.nswathletics.org.au/meets/59284/events/individual/2165463) - Nisini Rajapaksha Mudiyanse - 2025 | 1.50m - Nisini Rajapaksha Mudiyanse - 2025 |
+| Long Jump | ✓ | 🎉 [4.52m](http://www.littlearesults.com/Data/2024/17_NMZ/241129F343.htm) - Lisara Seneviratne - 2024 | 🎉 [4.53m](https://liveresults.nswathletics.org.au/meets/59284/events/individual/2165440) - Nisini Rajapaksha Mudiyanse - 2025 | 🎉 [5.59m](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958730) - Olivia Loring - 2026 |
+| Triple Jump | ✓ | 🎉 [10.02m](http://www.littlearesults.com/Data/2024/17_NMZ/241129F345.htm) - Lisara Seneviratne - 2024 | 🎉 [10.41m](https://liveresults.nswathletics.org.au/meets/59284/events/individual/2165598) - Nisini Rajapaksha Mudiyanse - 2025 | 🎉 [12.28m](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958454) - Olivia Loring - 2026 |
 
 ## 17s Boys
 
@@ -389,7 +390,7 @@ The two tables at the end list every record set at the 24/25, 25/26 and 26/27 me
 | 1500m Walk | 6:21.30 - Jordan Mulhearn - 2009 | 6:21.30 - Jordan Mulhearn - 2009 | 6:21.30 - Jordan Mulhearn - 2009 | 6:21.30 - Jordan Mulhearn - 2009 |
 | 110m Hurdles (76cm) | 14.44 - Matthew Hunt - 2022 | 14.44 - Matthew Hunt - 2022 | 14.44 - Matthew Hunt - 2022 | 14.44 - Matthew Hunt - 2022 |
 | 300m Hurdles (76cm) | 38.69 - Matthew Hunt - 2022 | — | — | — |
-| 400m Hurdles (76cm) | — | 🎉 1:08.53 - Lewis Wong - 2024 | 1:08.53 - Lewis Wong - 2024 | 1:08.53 - Lewis Wong - 2024 |
+| 400m Hurdles (76cm) | — | 🎉 [1:08.53](http://www.littlearesults.com/Data/2024/17_NMZ/241129F094.htm) - Lewis Wong - 2024 | 1:08.53 - Lewis Wong - 2024 | 1:08.53 - Lewis Wong - 2024 |
 | Shot Put (5kg) | 17.25m - Benjamin Stevens - 2022 | 17.25m - Benjamin Stevens - 2022 | 17.25m - Benjamin Stevens - 2022 | 17.25m - Benjamin Stevens - 2022 |
 | Discus (1.5kg) | 52.10m - Nicholas Frost - 2015 | 52.10m - Nicholas Frost - 2015 | 52.10m - Nicholas Frost - 2015 | 52.10m - Nicholas Frost - 2015 |
 | Javelin (700g) | 54.70m - Bayden Little - 2019 | 54.70m - Bayden Little - 2019 | 54.70m - Bayden Little - 2019 | 54.70m - Bayden Little - 2019 |
@@ -407,7 +408,7 @@ The two tables at the end list every record set at the 24/25, 25/26 and 26/27 me
 | 800m | 2:21.60 - Hannah Menday - 2008 | 2:21.60 - Hannah Menday - 2008 | 2:21.60 - Hannah Menday - 2008 | 2:21.60 - Hannah Menday - 2008 |
 | 1500m | 4:43.10 - Kate Spencer - 2011 | 4:43.10 - Kate Spencer - 2011 | 4:43.10 - Kate Spencer - 2011 | 4:43.10 - Kate Spencer - 2011 |
 | 3000m | 10:41.90 - Kate Spencer - 2011 | 10:41.90 - Kate Spencer - 2011 | 10:41.90 - Kate Spencer - 2011 | 10:41.90 - Kate Spencer - 2011 |
-| 1500m Walk | 7:06.40 - Jasmyn Mc Donald - 2014 | 7:06.40 - Jasmyn Mc Donald - 2014 | 🎉 7:04.02 - Jessica Loring - 2025 | 🎉 6:35.77 - Sophie Polkinghorne - 2026 |
+| 1500m Walk | 7:06.40 - Jasmyn Mc Donald - 2014 | 7:06.40 - Jasmyn Mc Donald - 2014 | 🎉 [7:04.02](https://liveresults.nswathletics.org.au/meets/59284/events/individual/2165368) - Jessica Loring - 2025 | 🎉 [6:35.77](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958576) - Sophie Polkinghorne - 2026 |
 | 100m Hurdles (76cm) | 14.40 - Michelle Jenneke - 2009 | 14.40 - Michelle Jenneke - 2009 | 14.40 - Michelle Jenneke - 2009 | 14.40 - Michelle Jenneke - 2009 |
 | 300m Hurdles (76cm) | 46.98 - Annika Lynch - 2019 | — | — | — |
 | 400m Hurdles (76cm) | — | ✓ | ✓ | ✓ |
@@ -422,41 +423,41 @@ The two tables at the end list every record set at the 24/25, 25/26 and 26/27 me
 
 | Event | 23/24 | 24/25 | 25/26 | 26/27 |
 |---|:-:|:-:|:-:|:-:|
-| 100m | — | — | ✓ | 🎉 11.83 - Charlie Hennessy-Bowden - 2026 |
-| 200m | — | — | 🎉 28.70 - Aaron Pease - 2025 | 🎉 25.91 - Ansson So - 2026 |
-| 400m | — | — | 🎉 1:03.11 - Aaron Pease - 2025 | 1:03.11 - Aaron Pease - 2025 |
-| 800m | — | — | 🎉 2:24.86 - Aaron Pease - 2025 | 🎉 1:59.79 - Benjamin Woodhouse - 2026 |
-| 1500m | — | — | ✓ | 🎉 4:08.27 - Benjamin Woodhouse - 2026 |
-| 3000m | — | — | ✓ | 🎉 9:11.40 - Benjamin Woodhouse - 2026 |
-| 1500m Walk | — | — | ✓ | 🎉 6:36.48 - Christopher Nilon - 2026 |
-| 110m Hurdles (76cm) | — | — | 🎉 15.29 - Lewis Wong - 2025 | 15.29 - Lewis Wong - 2025 |
-| 400m Hurdles (76cm) | — | — | 🎉 59.57 - Lewis Wong - 2025 | 59.57 - Lewis Wong - 2025 |
-| Shot Put (6kg) | — | — | 🎉 5.22m - Jacob Thurston - 2025 | 🎉 11.24m - Justin Billingsley - 2026 |
-| Discus (1.75kg) | — | — | 🎉 40.13m - Lachlan Waldron - 2025 | 40.13m - Lachlan Waldron - 2025 |
-| Javelin (800g) | — | — | 🎉 44.24m - Justin Billingsley - 2025 | 🎉 48.74m - Ryan Redhead - 2026 |
+| 100m | — | — | ✓ | 🎉 [11.83](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958569) - Charlie Hennessy-Bowden - 2026 |
+| 200m | — | — | 🎉 [28.70](https://liveresults.nswathletics.org.au/meets/59284/events/individual/2165556) - Aaron Pease - 2025 | 🎉 [25.91](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958756) - Ansson So - 2026 |
+| 400m | — | — | 🎉 [1:03.11](https://liveresults.nswathletics.org.au/meets/59284/events/individual/2165445) - Aaron Pease - 2025 | 1:03.11 - Aaron Pease - 2025 |
+| 800m | — | — | 🎉 [2:24.86](https://liveresults.nswathletics.org.au/meets/59284/events/individual/2165427) - Aaron Pease - 2025 | 🎉 [1:59.79](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958596) - Benjamin Woodhouse - 2026 |
+| 1500m | — | — | ✓ | 🎉 [4:08.27](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958496) - Benjamin Woodhouse - 2026 |
+| 3000m | — | — | ✓ | 🎉 [9:11.40](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958651) - Benjamin Woodhouse - 2026 |
+| 1500m Walk | — | — | ✓ | 🎉 [6:36.48](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958577) - Christopher Nilon - 2026 |
+| 110m Hurdles (76cm) | — | — | 🎉 [15.29](https://liveresults.nswathletics.org.au/meets/59284/events/individual/2165461) - Lewis Wong - 2025 | 15.29 - Lewis Wong - 2025 |
+| 400m Hurdles (76cm) | — | — | 🎉 [59.57](https://liveresults.nswathletics.org.au/meets/59284/events/individual/2165623) - Lewis Wong - 2025 | 59.57 - Lewis Wong - 2025 |
+| Shot Put (6kg) | — | — | 🎉 [5.22m](https://liveresults.nswathletics.org.au/meets/59284/events/individual/2165528) - Jacob Thurston - 2025 | 🎉 [11.24m](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958443) - Justin Billingsley - 2026 |
+| Discus (1.75kg) | — | — | 🎉 [40.13m](https://liveresults.nswathletics.org.au/meets/59284/events/individual/2165553) - Lachlan Waldron - 2025 | 40.13m - Lachlan Waldron - 2025 |
+| Javelin (800g) | — | — | 🎉 [44.24m](https://liveresults.nswathletics.org.au/meets/59284/events/individual/2165339) - Justin Billingsley - 2025 | 🎉 [48.74m](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958702) - Ryan Redhead - 2026 |
 | High Jump | — | — | ✓ | ✓ |
-| Long Jump | — | — | 🎉 5.45m - Lewis Wong - 2025 | 🎉 6.12m - Tomasi Waqabaca - 2026 |
-| Triple Jump | — | — | 🎉 13.21m - Lewis Wong - 2025 | 13.21m - Lewis Wong - 2025 |
+| Long Jump | — | — | 🎉 [5.45m](https://liveresults.nswathletics.org.au/meets/59284/events/individual/2165520) - Lewis Wong - 2025 | 🎉 [6.12m](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958451) - Tomasi Waqabaca - 2026 |
+| Triple Jump | — | — | 🎉 [13.21m](https://liveresults.nswathletics.org.au/meets/59284/events/individual/2165400) - Lewis Wong - 2025 | 13.21m - Lewis Wong - 2025 |
 
 ## U20 Girls
 
 | Event | 23/24 | 24/25 | 25/26 | 26/27 |
 |---|:-:|:-:|:-:|:-:|
-| 100m | — | — | ✓ | 🎉 13.95 - Isabelle Green - 2026 |
+| 100m | — | — | ✓ | 🎉 [13.95](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958705) - Isabelle Green - 2026 |
 | 200m | — | — | ✓ | ✓ |
 | 400m | — | — | ✓ | ✓ |
-| 800m | — | — | 🎉 3:41.84 - Yao Xuan (Cara) Zhong - 2025 | 3:41.84 - Yao Xuan (Cara) Zhong - 2025 |
+| 800m | — | — | 🎉 [3:41.84](https://liveresults.nswathletics.org.au/meets/59284/events/individual/2165410) - Yao Xuan (Cara) Zhong - 2025 | 3:41.84 - Yao Xuan (Cara) Zhong - 2025 |
 | 1500m | — | — | ✓ | ✓ |
-| 3000m | — | — | 🎉 16:43.98 - Yao Xuan (Cara) Zhong - 2025 | 🎉 15:33.10 - Yao Xuan (Cara) Zhong - 2026 |
+| 3000m | — | — | 🎉 [16:43.98](https://liveresults.nswathletics.org.au/meets/59284/events/individual/2165333) - Yao Xuan (Cara) Zhong - 2025 | 🎉 [15:33.10](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958650) - Yao Xuan (Cara) Zhong - 2026 |
 | 1500m Walk | — | — | ✓ | ✓ |
 | 100m Hurdles (76cm) | — | — | ✓ | ✓ |
 | 400m Hurdles (76cm) | — | — | ✓ | ✓ |
-| Shot Put (4kg) | — | — | ✓ | 🎉 6.84m - Isabelle Green - 2026 |
-| Discus (1kg) | — | — | ✓ | 🎉 23.56m - Zoe Connell - 2026 |
-| Javelin (600g) | — | — | ✓ | 🎉 27.04m - Isabelle Green - 2026 |
+| Shot Put (4kg) | — | — | ✓ | 🎉 [6.84m](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958698) - Isabelle Green - 2026 |
+| Discus (1kg) | — | — | ✓ | 🎉 [23.56m](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958687) - Zoe Connell - 2026 |
+| Javelin (600g) | — | — | ✓ | 🎉 [27.04m](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958737) - Isabelle Green - 2026 |
 | High Jump | — | — | ✓ | ✓ |
-| Long Jump | — | — | ✓ | 🎉 5.44m - Tanna Kotulic - 2026 |
-| Triple Jump | — | — | ✓ | 🎉 11.38m - Tanna Kotulic - 2026 |
+| Long Jump | — | — | ✓ | 🎉 [5.44m](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958732) - Tanna Kotulic - 2026 |
+| Triple Jump | — | — | ✓ | 🎉 [11.38m](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958456) - Tanna Kotulic - 2026 |
 
 ## Junior Boys 4x100m Relay (9–12)
 
@@ -474,7 +475,7 @@ The two tables at the end list every record set at the 24/25, 25/26 and 26/27 me
 
 | Event | 23/24 | 24/25 | 25/26 | 26/27 |
 |---|:-:|:-:|:-:|:-:|
-| 4x100m Relay | 47.60 - Parramatta - 2010 | 47.60 - Parramatta - 2010 | 🎉 47.05 - Northern Suburbs - 2025 | 47.05 - Northern Suburbs - 2025 |
+| 4x100m Relay | 47.60 - Parramatta - 2010 | 47.60 - Parramatta - 2010 | 🎉 [47.05](https://liveresults.nswathletics.org.au/meets/59284/events/relay/373167) - Northern Suburbs - 2025 | 47.05 - Northern Suburbs - 2025 |
 
 ## Senior Girls 4x100m Relay (13–17)
 
@@ -490,47 +491,47 @@ The two tables at the end list every record set at the 24/25, 25/26 and 26/27 me
 
 | Group | Event | Mark | Athlete | Club | vs previous | Source |
 |---|---|---|---|---|---|---|
-| 11s Boys | 1100m Walk | 5:57.92 | Jaiden Chahal | North Rocks Carlingford | beat 6:00.70 Jordan Mulhearn 2003 | [results](https://liveresults.nswathletics.org.au/meets/80663) |
-| 11s Girls | Discus (500g) | 32.00m | Hannah Taganesia | Ryde | beat 30.41m Imogen Connell 2023 | [results](https://liveresults.nswathletics.org.au/meets/80663) |
-| 11s Girls | Javelin (400g) | 22.65m | Hannah Taganesia | Ryde | beat 20.95m Natasha Fairhall 2016 | [results](https://liveresults.nswathletics.org.au/meets/80663) |
-| 13s Boys | 90m Hurdles (76cm) | 15.23 | Nicholas Fijan | Northern Suburbs | beat 15.79 Max Williamson 2025 | [results](https://liveresults.nswathletics.org.au/meets/80663) |
-| 13s Boys | 200m Hurdles (76cm) | 29.25 | Nicholas Fijan | Northern Suburbs | beat 30.76 Max Williamson 2025 | [results](https://liveresults.nswathletics.org.au/meets/80663) |
-| 14s Boys | 300m Hurdles (76cm) | 45.75 | Max Williamson | Ryde | beat 45.84 Thomas Eaton 2024 | [results](https://liveresults.nswathletics.org.au/meets/80663) |
-| 14s Boys | Shot Put (4kg) | 13.07m | Deyron Dela Cruz | UTS Northern Suburbs | beat 10.75m Alfa Tai 2024 | [results](https://liveresults.nswathletics.org.au/meets/80663) |
-| 14s Girls | Javelin (500g) | 29.41m | Pippa Wang | Ryde | beat 24.81m Claire Wang 2025 | [results](https://liveresults.nswathletics.org.au/meets/80663) |
-| 15s Girls | 300m Hurdles (76cm) | 47.09 | Olivia Toshack | Northern Suburbs | beat 48.44 Nicolet D'Onofrio 2016 | [results](https://liveresults.nswathletics.org.au/meets/80663) |
-| 16s Boys | 100m | 12.05 | Marcus Bosnic | Ryde | beat 12.42 Ratu Viliame Lewanavanua 2024 | [results](https://liveresults.nswathletics.org.au/meets/80663) |
-| 16s Boys | 200m | 23.60 | Michael Kolosakas | North Rocks Carlingford | beat 24.61 Jamie Kastelan 2025 | [results](https://liveresults.nswathletics.org.au/meets/80663) |
-| 16s Boys | 1500m | 4:41.86 | Beau Snashall | Ryde | beat 5:14.42 Michael Perry 2024 | [results](https://liveresults.nswathletics.org.au/meets/80663) |
-| 16s Boys | 110m Hurdles (76cm) | 15.09 | Kyan Seale | Northern Suburbs | beat 15.64 Samuel Price 2024 | [results](https://liveresults.nswathletics.org.au/meets/80663) |
-| 16s Boys | High Jump | 1.82m | Kyan Seale | Northern Suburbs | beat 1.81m Ratu Viliame Lewanavanua 2024 | [results](https://liveresults.nswathletics.org.au/meets/80663) |
-| 16s Girls | 100m | 12.50 | Olivia Loring | Parramatta | beat 14.64 Kara Hazon 2024 | [results](https://liveresults.nswathletics.org.au/meets/80663) |
-| 16s Girls | 200m | 27.58 | Sienna Wade | Ryde | beat 29.38 Chiara Ewing 2024 | [results](https://liveresults.nswathletics.org.au/meets/80663) |
-| 16s Girls | 400m | 1:00.47 | Sienna Wade | Ryde | beat 1:17.35 Lily Jin 2025 | [results](https://liveresults.nswathletics.org.au/meets/80663) |
-| 16s Girls | 800m | 2:22.35 | Sienna Wade | Ryde | beat 2:24.02 Sophie Polkinghorne 2025 | [results](https://liveresults.nswathletics.org.au/meets/80663) |
-| 16s Girls | 1500m | 4:54.09 | Sienna Wade | Ryde | beat 5:03.93 Sophie Polkinghorne 2025 | [results](https://liveresults.nswathletics.org.au/meets/80663) |
-| 16s Girls | 3000m | 10:43.30 | Sienna Wade | Ryde | beat 11:28.80 Jessica Loring 2024 | [results](https://liveresults.nswathletics.org.au/meets/80663) |
-| 16s Girls | 100m Hurdles (76cm) | 17.33 | Alice Truong | North Rocks Carlingford | beat 18.42 Elina Setsiripaiboon 2025 | [results](https://liveresults.nswathletics.org.au/meets/80663) |
-| 16s Girls | 400m Hurdles (76cm) | 1:11.04 | MiaRose Everson | Ryde | beat 1:26.59 Ainsley Alexander 2024 | [results](https://liveresults.nswathletics.org.au/meets/80663) |
-| 16s Girls | Long Jump | 5.59m | Olivia Loring | Parramatta | beat 4.53m Nisini Rajapaksha Mudiyanse 2025 | [results](https://liveresults.nswathletics.org.au/meets/80663) |
-| 16s Girls | Triple Jump | 12.28m | Olivia Loring | Parramatta | beat 10.41m Nisini Rajapaksha Mudiyanse 2025 | [results](https://liveresults.nswathletics.org.au/meets/80663) |
-| 17s Girls | 1500m Walk | 6:35.77 | Sophie Polkinghorne | North Rocks Carlingford | beat 7:04.02 Jessica Loring 2025 | [results](https://liveresults.nswathletics.org.au/meets/80663) |
-| U20 Boys | 100m | 11.83 | Charlie Hennessy-Bowden | St Ignatius College Riverview | inaugural | [results](https://liveresults.nswathletics.org.au/meets/80663) |
-| U20 Boys | 200m | 25.91 | Ansson So | Northern Suburbs | beat 28.70 Aaron Pease 2025 | [results](https://liveresults.nswathletics.org.au/meets/80663) |
-| U20 Boys | 800m | 1:59.79 | Benjamin Woodhouse | North Rocks Carlingford | beat 2:24.86 Aaron Pease 2025 | [results](https://liveresults.nswathletics.org.au/meets/80663) |
-| U20 Boys | 1500m | 4:08.27 | Benjamin Woodhouse | North Rocks Carlingford | inaugural | [results](https://liveresults.nswathletics.org.au/meets/80663) |
-| U20 Boys | 3000m | 9:11.40 | Benjamin Woodhouse | North Rocks Carlingford | inaugural | [results](https://liveresults.nswathletics.org.au/meets/80663) |
-| U20 Boys | 1500m Walk | 6:36.48 | Christopher Nilon | North Rocks Carlingford | inaugural | [results](https://liveresults.nswathletics.org.au/meets/80663) |
-| U20 Boys | Shot Put (6kg) | 11.24m | Justin Billingsley | Cherrybrook | beat 5.22m Jacob Thurston 2025 | [results](https://liveresults.nswathletics.org.au/meets/80663) |
-| U20 Boys | Javelin (800g) | 48.74m | Ryan Redhead | Cherrybrook | beat 44.24m Justin Billingsley 2025 | [results](https://liveresults.nswathletics.org.au/meets/80663) |
-| U20 Boys | Long Jump | 6.12m | Tomasi Waqabaca | North Rocks Carlingford | beat 5.45m Lewis Wong 2025 | [results](https://liveresults.nswathletics.org.au/meets/80663) |
-| U20 Girls | 100m | 13.95 | Isabelle Green | Cherrybrook | inaugural | [results](https://liveresults.nswathletics.org.au/meets/80663) |
-| U20 Girls | 3000m | 15:33.10 | Yao Xuan (Cara) Zhong | Parramatta | beat 16:43.98 Yao Xuan (Cara) Zhong 2025 | [results](https://liveresults.nswathletics.org.au/meets/80663) |
-| U20 Girls | Shot Put (4kg) | 6.84m | Isabelle Green | Cherrybrook | inaugural | [results](https://liveresults.nswathletics.org.au/meets/80663) |
-| U20 Girls | Discus (1kg) | 23.56m | Zoe Connell | Cherrybrook | inaugural | [results](https://liveresults.nswathletics.org.au/meets/80663) |
-| U20 Girls | Javelin (600g) | 27.04m | Isabelle Green | Cherrybrook | inaugural | [results](https://liveresults.nswathletics.org.au/meets/80663) |
-| U20 Girls | Long Jump | 5.44m | Tanna Kotulic | Northern Suburbs | inaugural | [results](https://liveresults.nswathletics.org.au/meets/80663) |
-| U20 Girls | Triple Jump | 11.38m | Tanna Kotulic | Northern Suburbs | inaugural | [results](https://liveresults.nswathletics.org.au/meets/80663) |
+| 11s Boys | 1100m Walk | 5:57.92 | Jaiden Chahal | North Rocks Carlingford | beat 6:00.70 Jordan Mulhearn 2003 | [results](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958482) |
+| 11s Girls | Discus (500g) | 32.00m | Hannah Taganesia | Ryde | beat 30.41m Imogen Connell 2023 | [results](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958738) |
+| 11s Girls | Javelin (400g) | 22.65m | Hannah Taganesia | Ryde | beat 20.95m Natasha Fairhall 2016 | [results](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958721) |
+| 13s Boys | 90m Hurdles (76cm) | 15.23 | Nicholas Fijan | Northern Suburbs | beat 15.79 Max Williamson 2025 | [results](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958768) |
+| 13s Boys | 200m Hurdles (76cm) | 29.25 | Nicholas Fijan | Northern Suburbs | beat 30.76 Max Williamson 2025 | [results](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958641) |
+| 14s Boys | 300m Hurdles (76cm) | 45.75 | Max Williamson | Ryde | beat 45.84 Thomas Eaton 2024 | [results](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958643) |
+| 14s Boys | Shot Put (4kg) | 13.07m | Deyron Dela Cruz | UTS Northern Suburbs | beat 10.75m Alfa Tai 2024 | [results](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958723) |
+| 14s Girls | Javelin (500g) | 29.41m | Pippa Wang | Ryde | beat 24.81m Claire Wang 2025 | [results](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958446) |
+| 15s Girls | 300m Hurdles (76cm) | 47.09 | Olivia Toshack | Northern Suburbs | beat 48.44 Nicolet D'Onofrio 2016 | [results](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958644) |
+| 16s Boys | 100m | 12.05 | Marcus Bosnic | Ryde | beat 12.42 Ratu Viliame Lewanavanua 2024 | [results](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958545) |
+| 16s Boys | 200m | 23.60 | Michael Kolosakas | North Rocks Carlingford | beat 24.61 Jamie Kastelan 2025 | [results](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958618) |
+| 16s Boys | 1500m | 4:41.86 | Beau Snashall | Ryde | beat 5:14.42 Michael Perry 2024 | [results](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958495) |
+| 16s Boys | 110m Hurdles (76cm) | 15.09 | Kyan Seale | Northern Suburbs | beat 15.64 Samuel Price 2024 | [results](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958774) |
+| 16s Boys | High Jump | 1.82m | Kyan Seale | Northern Suburbs | beat 1.81m Ratu Viliame Lewanavanua 2024 | [results](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958724) |
+| 16s Girls | 100m | 12.50 | Olivia Loring | Parramatta | beat 14.64 Kara Hazon 2024 | [results](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958543) |
+| 16s Girls | 200m | 27.58 | Sienna Wade | Ryde | beat 29.38 Chiara Ewing 2024 | [results](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958752) |
+| 16s Girls | 400m | 1:00.47 | Sienna Wade | Ryde | beat 1:17.35 Lily Jin 2025 | [results](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958564) |
+| 16s Girls | 800m | 2:22.35 | Sienna Wade | Ryde | beat 2:24.02 Sophie Polkinghorne 2025 | [results](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958592) |
+| 16s Girls | 1500m | 4:54.09 | Sienna Wade | Ryde | beat 5:03.93 Sophie Polkinghorne 2025 | [results](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958494) |
+| 16s Girls | 3000m | 10:43.30 | Sienna Wade | Ryde | beat 11:28.80 Jessica Loring 2024 | [results](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958648) |
+| 16s Girls | 100m Hurdles (76cm) | 17.33 | Alice Truong | North Rocks Carlingford | beat 18.42 Elina Setsiripaiboon 2025 | [results](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958772) |
+| 16s Girls | 400m Hurdles (76cm) | 1:11.04 | MiaRose Everson | Ryde | beat 1:26.59 Ainsley Alexander 2024 | [results](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958562) |
+| 16s Girls | Long Jump | 5.59m | Olivia Loring | Parramatta | beat 4.53m Nisini Rajapaksha Mudiyanse 2025 | [results](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958730) |
+| 16s Girls | Triple Jump | 12.28m | Olivia Loring | Parramatta | beat 10.41m Nisini Rajapaksha Mudiyanse 2025 | [results](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958454) |
+| 17s Girls | 1500m Walk | 6:35.77 | Sophie Polkinghorne | North Rocks Carlingford | beat 7:04.02 Jessica Loring 2025 | [results](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958576) |
+| U20 Boys | 100m | 11.83 | Charlie Hennessy-Bowden | St Ignatius College Riverview | inaugural | [results](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958569) |
+| U20 Boys | 200m | 25.91 | Ansson So | Northern Suburbs | beat 28.70 Aaron Pease 2025 | [results](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958756) |
+| U20 Boys | 800m | 1:59.79 | Benjamin Woodhouse | North Rocks Carlingford | beat 2:24.86 Aaron Pease 2025 | [results](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958596) |
+| U20 Boys | 1500m | 4:08.27 | Benjamin Woodhouse | North Rocks Carlingford | inaugural | [results](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958496) |
+| U20 Boys | 3000m | 9:11.40 | Benjamin Woodhouse | North Rocks Carlingford | inaugural | [results](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958651) |
+| U20 Boys | 1500m Walk | 6:36.48 | Christopher Nilon | North Rocks Carlingford | inaugural | [results](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958577) |
+| U20 Boys | Shot Put (6kg) | 11.24m | Justin Billingsley | Cherrybrook | beat 5.22m Jacob Thurston 2025 | [results](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958443) |
+| U20 Boys | Javelin (800g) | 48.74m | Ryan Redhead | Cherrybrook | beat 44.24m Justin Billingsley 2025 | [results](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958702) |
+| U20 Boys | Long Jump | 6.12m | Tomasi Waqabaca | North Rocks Carlingford | beat 5.45m Lewis Wong 2025 | [results](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958451) |
+| U20 Girls | 100m | 13.95 | Isabelle Green | Cherrybrook | inaugural | [results](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958705) |
+| U20 Girls | 3000m | 15:33.10 | Yao Xuan (Cara) Zhong | Parramatta | beat 16:43.98 Yao Xuan (Cara) Zhong 2025 | [results](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958650) |
+| U20 Girls | Shot Put (4kg) | 6.84m | Isabelle Green | Cherrybrook | inaugural | [results](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958698) |
+| U20 Girls | Discus (1kg) | 23.56m | Zoe Connell | Cherrybrook | inaugural | [results](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958687) |
+| U20 Girls | Javelin (600g) | 27.04m | Isabelle Green | Cherrybrook | inaugural | [results](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958737) |
+| U20 Girls | Long Jump | 5.44m | Tanna Kotulic | Northern Suburbs | inaugural | [results](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958732) |
+| U20 Girls | Triple Jump | 11.38m | Tanna Kotulic | Northern Suburbs | inaugural | [results](https://liveresults.nswathletics.org.au/meets/80663/events/individual/2958456) |
 
 ### Set 25/26 (18)
 

@@ -519,47 +519,47 @@ Sources: the current events and specs, and the dated change notes, from the [Ryd
 
 | Group | Event | Mark | Athlete | Club | vs previous | Source |
 |---|---|---|---|---|---|---|
-| 11s Boys | 1100m Walk | 5:57.92 | Jaiden Chahal | North Rocks Carlingford | beat 6:00.70 Jordan Mulhearn 2003 | `data/2026 North Met Zone full results.mdb` |
-| 11s Girls | Discus (500g) | 32.00m | Hannah Taganesia | Ryde | beat 30.41m Imogen Connell 2023 | `data/2026 North Met Zone full results.mdb` |
-| 11s Girls | Javelin (400g) | 22.65m | Hannah Taganesia | Ryde | beat 20.95m Natasha Fairhall 2016 | `data/2026 North Met Zone full results.mdb` |
-| 13s Boys | 90m Hurdles (76cm) | 15.23 | Nicholas Fijan | Northern Suburbs | beat 15.79 Max Williamson 2025 | `data/2026 North Met Zone full results.mdb` |
-| 13s Boys | 200m Hurdles (76cm) | 29.25 | Nicholas Fijan | Northern Suburbs | beat 30.76 Max Williamson 2025 | `data/2026 North Met Zone full results.mdb` |
-| 14s Boys | 300m Hurdles (76cm) | 45.75 | Max Williamson | Ryde | beat 45.84 Thomas Eaton 2024 | `data/2026 North Met Zone full results.mdb` |
-| 14s Boys | Shot Put (4kg) | 13.07m | Deyron Dela Cruz | UTS Northern Suburbs | beat 10.75m Alfa Tai 2024 | `data/2026 North Met Zone full results.mdb` |
-| 14s Girls | Javelin (500g) | 29.41m | Pippa Wang | Ryde | beat 24.81m Claire Wang 2025 | `data/2026 North Met Zone full results.mdb` |
-| 15s Girls | 300m Hurdles (76cm) | 47.09 | Olivia Toshack | Northern Suburbs | beat 48.44 Nicolet D'Onofrio 2016 | `data/2026 North Met Zone full results.mdb` |
-| 16s Boys | 100m | 12.05 | Marcus Bosnic | Ryde | beat 12.42 Ratu Viliame Lewanavanua 2024 | `data/2026 North Met Zone full results.mdb` |
-| 16s Boys | 200m | 23.60 | Michael Kolosakas | North Rocks Carlingford | beat 24.61 Jamie Kastelan 2025 | `data/2026 North Met Zone full results.mdb` |
-| 16s Boys | 1500m | 4:41.86 | Beau Snashall | Ryde | beat 5:14.42 Michael Perry 2024 | `data/2026 North Met Zone full results.mdb` |
-| 16s Boys | 110m Hurdles (76cm) | 15.09 | Kyan Seale | Northern Suburbs | beat 15.64 Samuel Price 2024 | `data/2026 North Met Zone full results.mdb` |
-| 16s Boys | High Jump | 1.82m | Kyan Seale | Northern Suburbs | beat 1.81m Ratu Viliame Lewanavanua 2024 | `data/2026 North Met Zone full results.mdb` |
-| 16s Girls | 100m | 12.50 | Olivia Loring | Parramatta | beat 14.64 Kara Hazon 2024 | `data/2026 North Met Zone full results.mdb` |
-| 16s Girls | 200m | 27.58 | Sienna Wade | Ryde | beat 29.38 Chiara Ewing 2024 | `data/2026 North Met Zone full results.mdb` |
-| 16s Girls | 400m | 1:00.47 | Sienna Wade | Ryde | beat 1:17.35 Lily Jin 2025 | `data/2026 North Met Zone full results.mdb` |
-| 16s Girls | 800m | 2:22.35 | Sienna Wade | Ryde | beat 2:24.02 Sophie Polkinghorne 2025 | `data/2026 North Met Zone full results.mdb` |
-| 16s Girls | 1500m | 4:54.09 | Sienna Wade | Ryde | beat 5:03.93 Sophie Polkinghorne 2025 | `data/2026 North Met Zone full results.mdb` |
-| 16s Girls | 3000m | 10:43.30 | Sienna Wade | Ryde | beat 11:28.80 Jessica Loring 2024 | `data/2026 North Met Zone full results.mdb` |
-| 16s Girls | 100m Hurdles (76cm) | 17.33 | Alice Truong | North Rocks Carlingford | beat 18.42 Elina Setsiripaiboon 2025 | `data/2026 North Met Zone full results.mdb` |
-| 16s Girls | 400m Hurdles (76cm) | 1:11.04 | MiaRose Everson | Ryde | beat 1:26.59 Ainsley Alexander 2024 | `data/2026 North Met Zone full results.mdb` |
-| 16s Girls | Long Jump | 5.59m | Olivia Loring | Parramatta | beat 4.53m Nisini Rajapaksha Mudiyanse 2025 | `data/2026 North Met Zone full results.mdb` |
-| 16s Girls | Triple Jump | 12.28m | Olivia Loring | Parramatta | beat 10.41m Nisini Rajapaksha Mudiyanse 2025 | `data/2026 North Met Zone full results.mdb` |
-| 17s Girls | 1500m Walk | 6:35.77 | Sophie Polkinghorne | North Rocks Carlingford | beat 7:04.02 Jessica Loring 2025 | `data/2026 North Met Zone full results.mdb` |
-| U20 Boys | 100m | 11.83 | Charlie Hennessy-Bowden | St Ignatius College Riverview | inaugural | `data/2026 North Met Zone full results.mdb` |
-| U20 Boys | 200m | 25.91 | Ansson So | Northern Suburbs | beat 28.70 Aaron Pease 2025 | `data/2026 North Met Zone full results.mdb` |
-| U20 Boys | 800m | 1:59.79 | Benjamin Woodhouse | North Rocks Carlingford | beat 2:24.86 Aaron Pease 2025 | `data/2026 North Met Zone full results.mdb` |
-| U20 Boys | 1500m | 4:08.27 | Benjamin Woodhouse | North Rocks Carlingford | inaugural | `data/2026 North Met Zone full results.mdb` |
-| U20 Boys | 3000m | 9:11.40 | Benjamin Woodhouse | North Rocks Carlingford | inaugural | `data/2026 North Met Zone full results.mdb` |
-| U20 Boys | 1500m Walk | 6:36.48 | Christopher Nilon | North Rocks Carlingford | inaugural | `data/2026 North Met Zone full results.mdb` |
-| U20 Boys | Shot Put (6kg) | 11.24m | Justin Billingsley | Cherrybrook | beat 5.22m Jacob Thurston 2025 | `data/2026 North Met Zone full results.mdb` |
-| U20 Boys | Javelin (800g) | 48.74m | Ryan Redhead | Cherrybrook | beat 44.24m Justin Billingsley 2025 | `data/2026 North Met Zone full results.mdb` |
-| U20 Boys | Long Jump | 6.12m | Tomasi Waqabaca | North Rocks Carlingford | beat 5.45m Lewis Wong 2025 | `data/2026 North Met Zone full results.mdb` |
-| U20 Girls | 100m | 13.95 | Isabelle Green | Cherrybrook | inaugural | `data/2026 North Met Zone full results.mdb` |
-| U20 Girls | 3000m | 15:33.10 | Yao Xuan (Cara) Zhong | Parramatta | beat 16:43.98 Yao Xuan (Cara) Zhong 2025 | `data/2026 North Met Zone full results.mdb` |
-| U20 Girls | Shot Put (4kg) | 6.84m | Isabelle Green | Cherrybrook | inaugural | `data/2026 North Met Zone full results.mdb` |
-| U20 Girls | Discus (1kg) | 23.56m | Zoe Connell | Cherrybrook | inaugural | `data/2026 North Met Zone full results.mdb` |
-| U20 Girls | Javelin (600g) | 27.04m | Isabelle Green | Cherrybrook | inaugural | `data/2026 North Met Zone full results.mdb` |
-| U20 Girls | Long Jump | 5.44m | Tanna Kotulic | Northern Suburbs | inaugural | `data/2026 North Met Zone full results.mdb` |
-| U20 Girls | Triple Jump | 11.38m | Tanna Kotulic | Northern Suburbs | inaugural | `data/2026 North Met Zone full results.mdb` |
+| 11s Boys | 1100m Walk | 5:57.92 | Jaiden Chahal | North Rocks Carlingford | beat 6:00.70 Jordan Mulhearn 2003 | `data/results/athleticlive/2026_80663/individual-2958482.json` |
+| 11s Girls | Discus (500g) | 32.00m | Hannah Taganesia | Ryde | beat 30.41m Imogen Connell 2023 | `data/results/athleticlive/2026_80663/individual-2958738.json` |
+| 11s Girls | Javelin (400g) | 22.65m | Hannah Taganesia | Ryde | beat 20.95m Natasha Fairhall 2016 | `data/results/athleticlive/2026_80663/individual-2958721.json` |
+| 13s Boys | 90m Hurdles (76cm) | 15.23 | Nicholas Fijan | Northern Suburbs | beat 15.79 Max Williamson 2025 | `data/results/athleticlive/2026_80663/individual-2958768.json` |
+| 13s Boys | 200m Hurdles (76cm) | 29.25 | Nicholas Fijan | Northern Suburbs | beat 30.76 Max Williamson 2025 | `data/results/athleticlive/2026_80663/individual-2958641.json` |
+| 14s Boys | 300m Hurdles (76cm) | 45.75 | Max Williamson | Ryde | beat 45.84 Thomas Eaton 2024 | `data/results/athleticlive/2026_80663/individual-2958643.json` |
+| 14s Boys | Shot Put (4kg) | 13.07m | Deyron Dela Cruz | UTS Northern Suburbs | beat 10.75m Alfa Tai 2024 | `data/results/athleticlive/2026_80663/individual-2958723.json` |
+| 14s Girls | Javelin (500g) | 29.41m | Pippa Wang | Ryde | beat 24.81m Claire Wang 2025 | `data/results/athleticlive/2026_80663/individual-2958446.json` |
+| 15s Girls | 300m Hurdles (76cm) | 47.09 | Olivia Toshack | Northern Suburbs | beat 48.44 Nicolet D'Onofrio 2016 | `data/results/athleticlive/2026_80663/individual-2958644.json` |
+| 16s Boys | 100m | 12.05 | Marcus Bosnic | Ryde | beat 12.42 Ratu Viliame Lewanavanua 2024 | `data/results/athleticlive/2026_80663/individual-2958545.json` |
+| 16s Boys | 200m | 23.60 | Michael Kolosakas | North Rocks Carlingford | beat 24.61 Jamie Kastelan 2025 | `data/results/athleticlive/2026_80663/individual-2958618.json` |
+| 16s Boys | 1500m | 4:41.86 | Beau Snashall | Ryde | beat 5:14.42 Michael Perry 2024 | `data/results/athleticlive/2026_80663/individual-2958495.json` |
+| 16s Boys | 110m Hurdles (76cm) | 15.09 | Kyan Seale | Northern Suburbs | beat 15.64 Samuel Price 2024 | `data/results/athleticlive/2026_80663/individual-2958774.json` |
+| 16s Boys | High Jump | 1.82m | Kyan Seale | Northern Suburbs | beat 1.81m Ratu Viliame Lewanavanua 2024 | `data/results/athleticlive/2026_80663/individual-2958724.json` |
+| 16s Girls | 100m | 12.50 | Olivia Loring | Parramatta | beat 14.64 Kara Hazon 2024 | `data/results/athleticlive/2026_80663/individual-2958543.json` |
+| 16s Girls | 200m | 27.58 | Sienna Wade | Ryde | beat 29.38 Chiara Ewing 2024 | `data/results/athleticlive/2026_80663/individual-2958752.json` |
+| 16s Girls | 400m | 1:00.47 | Sienna Wade | Ryde | beat 1:17.35 Lily Jin 2025 | `data/results/athleticlive/2026_80663/individual-2958564.json` |
+| 16s Girls | 800m | 2:22.35 | Sienna Wade | Ryde | beat 2:24.02 Sophie Polkinghorne 2025 | `data/results/athleticlive/2026_80663/individual-2958592.json` |
+| 16s Girls | 1500m | 4:54.09 | Sienna Wade | Ryde | beat 5:03.93 Sophie Polkinghorne 2025 | `data/results/athleticlive/2026_80663/individual-2958494.json` |
+| 16s Girls | 3000m | 10:43.30 | Sienna Wade | Ryde | beat 11:28.80 Jessica Loring 2024 | `data/results/athleticlive/2026_80663/individual-2958648.json` |
+| 16s Girls | 100m Hurdles (76cm) | 17.33 | Alice Truong | North Rocks Carlingford | beat 18.42 Elina Setsiripaiboon 2025 | `data/results/athleticlive/2026_80663/individual-2958772.json` |
+| 16s Girls | 400m Hurdles (76cm) | 1:11.04 | MiaRose Everson | Ryde | beat 1:26.59 Ainsley Alexander 2024 | `data/results/athleticlive/2026_80663/individual-2958562.json` |
+| 16s Girls | Long Jump | 5.59m | Olivia Loring | Parramatta | beat 4.53m Nisini Rajapaksha Mudiyanse 2025 | `data/results/athleticlive/2026_80663/individual-2958730.json` |
+| 16s Girls | Triple Jump | 12.28m | Olivia Loring | Parramatta | beat 10.41m Nisini Rajapaksha Mudiyanse 2025 | `data/results/athleticlive/2026_80663/individual-2958454.json` |
+| 17s Girls | 1500m Walk | 6:35.77 | Sophie Polkinghorne | North Rocks Carlingford | beat 7:04.02 Jessica Loring 2025 | `data/results/athleticlive/2026_80663/individual-2958576.json` |
+| U20 Boys | 100m | 11.83 | Charlie Hennessy-Bowden | St Ignatius College Riverview | inaugural | `data/results/athleticlive/2026_80663/individual-2958569.json` |
+| U20 Boys | 200m | 25.91 | Ansson So | Northern Suburbs | beat 28.70 Aaron Pease 2025 | `data/results/athleticlive/2026_80663/individual-2958756.json` |
+| U20 Boys | 800m | 1:59.79 | Benjamin Woodhouse | North Rocks Carlingford | beat 2:24.86 Aaron Pease 2025 | `data/results/athleticlive/2026_80663/individual-2958596.json` |
+| U20 Boys | 1500m | 4:08.27 | Benjamin Woodhouse | North Rocks Carlingford | inaugural | `data/results/athleticlive/2026_80663/individual-2958496.json` |
+| U20 Boys | 3000m | 9:11.40 | Benjamin Woodhouse | North Rocks Carlingford | inaugural | `data/results/athleticlive/2026_80663/individual-2958651.json` |
+| U20 Boys | 1500m Walk | 6:36.48 | Christopher Nilon | North Rocks Carlingford | inaugural | `data/results/athleticlive/2026_80663/individual-2958577.json` |
+| U20 Boys | Shot Put (6kg) | 11.24m | Justin Billingsley | Cherrybrook | beat 5.22m Jacob Thurston 2025 | `data/results/athleticlive/2026_80663/individual-2958443.json` |
+| U20 Boys | Javelin (800g) | 48.74m | Ryan Redhead | Cherrybrook | beat 44.24m Justin Billingsley 2025 | `data/results/athleticlive/2026_80663/individual-2958702.json` |
+| U20 Boys | Long Jump | 6.12m | Tomasi Waqabaca | North Rocks Carlingford | beat 5.45m Lewis Wong 2025 | `data/results/athleticlive/2026_80663/individual-2958451.json` |
+| U20 Girls | 100m | 13.95 | Isabelle Green | Cherrybrook | inaugural | `data/results/athleticlive/2026_80663/individual-2958705.json` |
+| U20 Girls | 3000m | 15:33.10 | Yao Xuan (Cara) Zhong | Parramatta | beat 16:43.98 Yao Xuan (Cara) Zhong 2025 | `data/results/athleticlive/2026_80663/individual-2958650.json` |
+| U20 Girls | Shot Put (4kg) | 6.84m | Isabelle Green | Cherrybrook | inaugural | `data/results/athleticlive/2026_80663/individual-2958698.json` |
+| U20 Girls | Discus (1kg) | 23.56m | Zoe Connell | Cherrybrook | inaugural | `data/results/athleticlive/2026_80663/individual-2958687.json` |
+| U20 Girls | Javelin (600g) | 27.04m | Isabelle Green | Cherrybrook | inaugural | `data/results/athleticlive/2026_80663/individual-2958737.json` |
+| U20 Girls | Long Jump | 5.44m | Tanna Kotulic | Northern Suburbs | inaugural | `data/results/athleticlive/2026_80663/individual-2958732.json` |
+| U20 Girls | Triple Jump | 11.38m | Tanna Kotulic | Northern Suburbs | inaugural | `data/results/athleticlive/2026_80663/individual-2958456.json` |
 
 ### Set 25/26 (18)
 
