@@ -487,89 +487,50 @@ Sources: the current events and specs, and the dated change notes, from the [Ryd
 | Long Jump | — | — | — | — | — | — | — | — | — | — | — | — | — | 🎉 5.44m<br><small>Tanna Kotulic 2026</small> |
 | Triple Jump | — | — | — | — | — | — | — | — | — | — | — | — | — | 🎉 11.38m<br><small>Tanna Kotulic 2026</small> |
 
-## 🎉 New records 24/25 to 26/27 (derived, to verify)
+## 🎉 Current records set 24/25 to 26/27 (derived, to verify)
 
-118 records set at the 24/25, 25/26 and 26/27 meets, worked out from the results (heats included).
+79 records set at the 24/25, 25/26 and 26/27 meets that still stand after 26/27, worked out from the results (heats included).
 
-| Season | Group | Event | Mark | Athlete | Club | vs previous | Source |
+| Set | Group | Event | Mark | Athlete | Club | vs previous | Source |
 |---|---|---|---|---|---|---|---|
 | 24/25 | 8s Boys | 400m Pack Start | 1:20.59 | Alexander Freese | Ryde | beat 1:21.76 Joshua Ekers 2023 | `data/results/littlearesults/2024_17_NMZ/241129F052.htm` |
 | 24/25 | 11s Boys | Discus (500g) | 37.51m | Archer W Griffiths | Ryde | beat 35.14m Andre Liyanage 2023 | `data/results/littlearesults/2024_17_NMZ/241129F210.htm` |
 | 24/25 | 11s Girls | 1100m Walk | 5:27.10 | Stella Wade | Ryde | beat 5:38.10 Eliza DeLaine 2011 | `data/results/littlearesults/2024_17_NMZ/241129F141.htm` |
-| 24/25 | 13s Boys | 90m Hurdles (76cm) | 15.91 | Josh Jones | Northern Suburbs | inaugural | `data/results/littlearesults/2024_17_NMZ/241129F080.htm` |
-| 24/25 | 13s Boys | 200m Hurdles (76cm) | 31.90 | Raff Oppedisano | Ryde | inaugural | `data/results/littlearesults/2024_17_NMZ/241129F088.htm` |
-| 24/25 | 13s Girls | 200m Hurdles (76cm) | 32.30 | Madison Tabrett | Cherrybrook | inaugural | `data/results/littlearesults/2024_17_NMZ/241129F087.htm` |
 | 24/25 | 14s Boys | 100m Hurdles (76cm) | 15.42 | Alexander Song | North Rocks Carlingford | inaugural | `data/results/littlearesults/2024_17_NMZ/241129F082.htm` |
-| 24/25 | 14s Boys | 300m Hurdles (76cm) | 45.84 | Thomas Eaton | Northern Suburbs | inaugural | `data/results/littlearesults/2024_17_NMZ/241129F090.htm` |
-| 24/25 | 14s Boys | Shot Put (4kg) | 10.75m | Alfa Tai | Northern Suburbs | inaugural | `data/results/littlearesults/2024_17_NMZ/241129F236.htm` |
 | 24/25 | 14s Boys | Javelin (700g) | 33.07m | Aryan Bharati | Cherrybrook | inaugural | `data/results/littlearesults/2024_17_NMZ/241129F248.htm` |
-| 24/25 | 14s Girls | 90m Hurdles (76cm) | 15.95 | Jacqueline Pawsey | Ryde | inaugural | `data/results/littlearesults/2024_17_NMZ/241129F081.htm` |
-| 24/25 | 14s Girls | 300m Hurdles (76cm) | 52.67 | Jacqueline Pawsey | Ryde | inaugural | `data/results/littlearesults/2024_17_NMZ/241129F089.htm` |
-| 24/25 | 14s Girls | Javelin (500g) | 21.11m | Hannah Lambert | North Rocks Carlingford | inaugural | `data/results/littlearesults/2024_17_NMZ/241129F247.htm` |
 | 24/25 | 14s Girls | Triple Jump | 11.49m | Hannah Lambert | North Rocks Carlingford | beat 11.48m Annika Lynch 2017 | `data/results/littlearesults/2024_17_NMZ/241129F195.htm` |
 | 24/25 | 15s Girls | 1500m | 4:49.99 | Aliyah Bennett | Cherrybrook | beat 4:52.40 Courtney Chamberlain 2009 | `data/results/littlearesults/2024_17_NMZ/241129F125.htm` |
 | 24/25 | 15s Girls | 3000m | 10:38.53 | Sophie Polkinghorne | North Rocks Carlingford | beat 10:42.00 A Coyle 1995 | `data/results/littlearesults/2024_17_NMZ/241129F133.htm` |
 | 24/25 | 15s Girls | 1500m Walk | 6:47.87 | Sophie Polkinghorne | North Rocks Carlingford | beat 6:50.79 Samantha Brown 2015 | `data/results/littlearesults/2024_17_NMZ/241129F149.htm` |
-| 24/25 | 16s Boys | 100m | 12.42 | Ratu Viliame Lewanavanua | North Rocks Carlingford | inaugural | `data/results/littlearesults/2024_17_NMZ/241129F324.htm` |
-| 24/25 | 16s Boys | 200m | 25.27 | Ratu Viliame Lewanavanua | North Rocks Carlingford | inaugural | `data/results/littlearesults/2024_17_NMZ/241129F326.htm` |
-| 24/25 | 16s Boys | 400m | 56.84 | Matteo Shipman | Northern Suburbs | inaugural | `data/results/littlearesults/2024_17_NMZ/241129F330.htm` |
 | 24/25 | 16s Boys | 800m | 2:06.56 | Matteo Shipman | Northern Suburbs | inaugural | `data/results/littlearesults/2024_17_NMZ/241129F334.htm` |
-| 24/25 | 16s Boys | 1500m | 5:14.42 | Michael Perry | North Rocks Carlingford | inaugural | `data/results/littlearesults/2024_17_NMZ/241129F336.htm` |
 | 24/25 | 16s Boys | 3000m | 11:31.04 | Christopher Nilon | North Rocks Carlingford | inaugural | `data/results/littlearesults/2024_17_NMZ/241129F340.htm` |
 | 24/25 | 16s Boys | 1500m Walk | 6:52.16 | Christopher Nilon | North Rocks Carlingford | inaugural | `data/results/littlearesults/2024_17_NMZ/241129F338.htm` |
-| 24/25 | 16s Boys | 110m Hurdles (76cm) | 15.64 | Samuel Price | Cherrybrook | inaugural | `data/results/littlearesults/2024_17_NMZ/241129F328.htm` |
 | 24/25 | 16s Boys | Shot Put (5kg) | 12.20m | Samuel Price | Cherrybrook | inaugural | `data/results/littlearesults/2024_17_NMZ/241129F352.htm` |
 | 24/25 | 16s Boys | Discus (1.5kg) | 38.48m | Samuel Price | Cherrybrook | inaugural | `data/results/littlearesults/2024_17_NMZ/241129F348.htm` |
 | 24/25 | 16s Boys | Javelin (700g) | 45.05m | Brenden Kim | North Rocks Carlingford | inaugural | `data/results/littlearesults/2024_17_NMZ/241129F350.htm` |
-| 24/25 | 16s Boys | High Jump | 1.81m | Ratu Viliame Lewanavanua | North Rocks Carlingford | inaugural | `data/results/littlearesults/2024_17_NMZ/241129F342.htm` |
 | 24/25 | 16s Boys | Long Jump | 6.54m | Ratu Viliame Lewanavanua | North Rocks Carlingford | inaugural | `data/results/littlearesults/2024_17_NMZ/241129F344.htm` |
 | 24/25 | 16s Boys | Triple Jump | 12.89m | Ratu Viliame Lewanavanua | North Rocks Carlingford | inaugural | `data/results/littlearesults/2024_17_NMZ/241129F346.htm` |
-| 24/25 | 16s Girls | 100m | 14.64 | Kara Hazon | North Rocks Carlingford | inaugural | `data/results/littlearesults/2024_17_NMZ/241129F323.htm` |
-| 24/25 | 16s Girls | 200m | 29.38 | Chiara Ewing | Parramatta | inaugural | `data/results/littlearesults/2024_17_NMZ/241129F325.htm` |
-| 24/25 | 16s Girls | 3000m | 11:28.80 | Jessica Loring | Parramatta | inaugural | `data/results/littlearesults/2024_17_NMZ/241129F339.htm` |
-| 24/25 | 16s Girls | 1500m Walk | 7:14.24 | Jessica Loring | Parramatta | inaugural | `data/results/littlearesults/2024_17_NMZ/241129F337.htm` |
-| 24/25 | 16s Girls | 400m Hurdles (76cm) | 1:26.59 | Ainsley Alexander | Northern Suburbs | inaugural | `data/results/littlearesults/2024_17_NMZ/241129F331.htm` |
 | 24/25 | 16s Girls | Shot Put (3kg) | 12.11m | Mikayla Duncombe | Ryde | inaugural | `data/results/littlearesults/2024_17_NMZ/241129F351.htm` |
 | 24/25 | 16s Girls | Discus (1kg) | 35.63m | Mikayla Duncombe | Ryde | inaugural | `data/results/littlearesults/2024_17_NMZ/241129F347.htm` |
 | 24/25 | 16s Girls | Javelin (500g) | 31.05m | Layla Tawbe | Cherrybrook | inaugural | `data/results/littlearesults/2024_17_NMZ/241129F349.htm` |
-| 24/25 | 16s Girls | High Jump | 1.25m | Zoe Connell | Cherrybrook | inaugural | `data/results/littlearesults/2024_17_NMZ/241129F341.htm` |
-| 24/25 | 16s Girls | Long Jump | 4.52m | Lisara Seneviratne | Parramatta | inaugural | `data/results/littlearesults/2024_17_NMZ/241129F343.htm` |
-| 24/25 | 16s Girls | Triple Jump | 10.02m | Lisara Seneviratne | Parramatta | inaugural | `data/results/littlearesults/2024_17_NMZ/241129F345.htm` |
 | 24/25 | 17s Boys | 400m Hurdles (76cm) | 1:08.53 | Lewis Wong | North Rocks Carlingford | inaugural | `data/results/littlearesults/2024_17_NMZ/241129F094.htm` |
 | 25/26 | 11s Girls | 80m Hurdles (60cm) | 14.55 | Emily Wigham | Cherrybrook | beat 15.15 Meredith Lee 2022 | `data/results/athleticlive/2025_59284/individual-2165788.json` |
 | 25/26 | 12s Girls | 1500m Walk | 7:21.70 | LilyEve Everson | Ryde | beat 7:31.80 Jessica Bennett 2003 | `data/results/athleticlive/2025_59284/individual-2165389.json` |
-| 25/26 | 13s Boys | 90m Hurdles (76cm) | 15.79 | Max Williamson | Ryde | beat 15.91 Josh Jones 2024 | `data/results/athleticlive/2025_59284/individual-2165605.json` |
-| 25/26 | 13s Boys | 200m Hurdles (76cm) | 30.76 | Max Williamson | Ryde | beat 31.90 Raff Oppedisano 2024 | `data/results/athleticlive/2025_59284/individual-2165727.json` |
 | 25/26 | 13s Boys | High Jump | 1.70m | Finn Leivesley | Cherrybrook | beat 1.69m Morgan Paterson 2008 | `data/results/athleticlive/2025_59284/individual-2165836.json` |
 | 25/26 | 13s Girls | 200m Hurdles (76cm) | 32.14 | Bree Madigan Wong | Northern Suburbs | beat 32.30 Madison Tabrett 2024 | `data/results/athleticlive/2025_59284/individual-2165555.json` |
 | 25/26 | 14s Girls | 90m Hurdles (76cm) | 15.19 | Olivia Toshack | Northern Suburbs | beat 15.95 Jacqueline Pawsey 2024 | `data/results/athleticlive/2025_59284/individual-2165628.json` |
 | 25/26 | 14s Girls | 300m Hurdles (76cm) | 48.43 | Olivia Toshack | Northern Suburbs | beat 52.67 Jacqueline Pawsey 2024 | `data/results/athleticlive/2025_59284/individual-2165663.json` |
-| 25/26 | 14s Girls | Javelin (500g) | 24.81m | Claire Wang | Ryde | beat 21.11m Hannah Lambert 2024 | `data/results/athleticlive/2025_59284/individual-2165519.json` |
 | 25/26 | 15s Boys | Long Jump | 6.64m | Alexander Song | North Rocks Carlingford | beat 6.51m Morgan Paterson 2010 | `data/results/athleticlive/2025_59284/individual-2165714.json` |
-| 25/26 | 16s Boys | 200m | 24.61 | Jamie Kastelan | North Rocks Carlingford | beat 25.27 Ratu Viliame Lewanavanua 2024 | `data/results/athleticlive/2025_59284/individual-2165449.json` |
 | 25/26 | 16s Boys | 400m | 54.62 | Charlie Watkins | U.T.S. Northern Suburbs | beat 56.84 Matteo Shipman 2024 | `data/results/athleticlive/2025_59284/individual-2165481.json` |
 | 25/26 | 16s Boys | 400m Hurdles (76cm) | 59.25 | Charlie Watkins | U.T.S. Northern Suburbs | inaugural | `data/results/athleticlive/2025_59284/individual-2165545.json` |
-| 25/26 | 16s Girls | 400m | 1:17.35 | Lily Jin | North Rocks Carlingford | inaugural | `data/results/athleticlive/2025_59284/individual-2165579.json` |
-| 25/26 | 16s Girls | 800m | 2:24.02 | Sophie Polkinghorne | North Rocks Carlingford | inaugural | `data/results/athleticlive/2025_59284/individual-2165386.json` |
-| 25/26 | 16s Girls | 1500m | 5:03.93 | Sophie Polkinghorne | North Rocks Carlingford | inaugural | `data/results/athleticlive/2025_59284/individual-2165660.json` |
 | 25/26 | 16s Girls | 1500m Walk | 6:46.97 | Sophie Polkinghorne | North Rocks Carlingford | beat 7:14.24 Jessica Loring 2024 | `data/results/athleticlive/2025_59284/individual-2165525.json` |
-| 25/26 | 16s Girls | 100m Hurdles (76cm) | 18.42 | Elina Setsiripaiboon | Northern Suburbs | inaugural | `data/results/athleticlive/2025_59284/individual-2165396.json` |
 | 25/26 | 16s Girls | High Jump | 1.50m | Nisini Rajapaksha Mudiyanse | Cherrybrook | beat 1.25m Zoe Connell 2024 | `data/results/athleticlive/2025_59284/individual-2165463.json` |
-| 25/26 | 16s Girls | Long Jump | 4.53m | Nisini Rajapaksha Mudiyanse | Cherrybrook | beat 4.52m Lisara Seneviratne 2024 | `data/results/athleticlive/2025_59284/individual-2165440.json` |
-| 25/26 | 16s Girls | Triple Jump | 10.41m | Nisini Rajapaksha Mudiyanse | Cherrybrook | beat 10.02m Lisara Seneviratne 2024 | `data/results/athleticlive/2025_59284/individual-2165598.json` |
-| 25/26 | 17s Girls | 1500m Walk | 7:04.02 | Jessica Loring | Parramatta | beat 7:06.40 Jasmyn Mc Donald 2014 | `data/results/athleticlive/2025_59284/individual-2165368.json` |
-| 25/26 | U20 Boys | 200m | 28.70 | Aaron Pease | Ryde | inaugural | `data/results/athleticlive/2025_59284/individual-2165556.json` |
 | 25/26 | U20 Boys | 400m | 1:03.11 | Aaron Pease | Ryde | inaugural | `data/results/athleticlive/2025_59284/individual-2165445.json` |
-| 25/26 | U20 Boys | 800m | 2:24.86 | Aaron Pease | Ryde | inaugural | `data/results/athleticlive/2025_59284/individual-2165427.json` |
 | 25/26 | U20 Boys | 110m Hurdles (76cm) | 15.29 | Lewis Wong | North Rocks Carlingford | inaugural | `data/results/athleticlive/2025_59284/individual-2165461.json` |
 | 25/26 | U20 Boys | 400m Hurdles (76cm) | 59.57 | Lewis Wong | North Rocks Carlingford | inaugural | `data/results/athleticlive/2025_59284/individual-2165623.json` |
-| 25/26 | U20 Boys | Shot Put (6kg) | 5.22m | Jacob Thurston | North Rocks Carlingford | inaugural | `data/results/athleticlive/2025_59284/individual-2165528.json` |
 | 25/26 | U20 Boys | Discus (1.75kg) | 40.13m | Lachlan Waldron | North Rocks Carlingford | inaugural | `data/results/athleticlive/2025_59284/individual-2165553.json` |
-| 25/26 | U20 Boys | Javelin (800g) | 44.24m | Justin Billingsley | Cherrybrook | inaugural | `data/results/athleticlive/2025_59284/individual-2165339.json` |
-| 25/26 | U20 Boys | Long Jump | 5.45m | Lewis Wong | North Rocks Carlingford | inaugural | `data/results/athleticlive/2025_59284/individual-2165520.json` |
 | 25/26 | U20 Boys | Triple Jump | 13.21m | Lewis Wong | North Rocks Carlingford | inaugural | `data/results/athleticlive/2025_59284/individual-2165400.json` |
 | 25/26 | U20 Girls | 800m | 3:41.84 | Yao Xuan (Cara) Zhong | Parramatta | inaugural | `data/results/athleticlive/2025_59284/individual-2165410.json` |
-| 25/26 | U20 Girls | 3000m | 16:43.98 | Yao Xuan (Cara) Zhong | Parramatta | inaugural | `data/results/athleticlive/2025_59284/individual-2165333.json` |
 | 26/27 | 11s Boys | 1100m Walk | 5:57.92 | Jaiden Chahal | North Rocks Carlingford Little | beat 6:00.70 Jordan Mulhearn 2003 | `data/2026 North Met Zone full results.mdb` |
 | 26/27 | 11s Girls | Discus (500g) | 32.00m | Hannah Taganesia | Ryde Athletics Centre Inc | beat 30.41m Imogen Connell 2023 | `data/2026 North Met Zone full results.mdb` |
 | 26/27 | 11s Girls | Javelin (400g) | 22.65m | Hannah Taganesia | Ryde Athletics Centre Inc | beat 20.95m Natasha Fairhall 2016 | `data/2026 North Met Zone full results.mdb` |
@@ -611,6 +572,52 @@ Sources: the current events and specs, and the dated change notes, from the [Ryd
 | 26/27 | U20 Girls | Javelin (600g) | 27.04m | Isabelle Green | Cherrybrook Athletics Club Inc | inaugural | `data/2026 North Met Zone full results.mdb` |
 | 26/27 | U20 Girls | Long Jump | 5.44m | Tanna Kotulic | Northern Suburbs Little Athlet | inaugural | `data/2026 North Met Zone full results.mdb` |
 | 26/27 | U20 Girls | Triple Jump | 11.38m | Tanna Kotulic | Northern Suburbs Little Athlet | inaugural | `data/2026 North Met Zone full results.mdb` |
+
+## Records set 24/25 to 25/26, superseded by 26/27
+
+39 records set at the 24/25 or 25/26 meets that have since been beaten (the current record is shown).
+
+| Set | Group | Event | Mark | Athlete | Club | vs previous | Current record | Source |
+|---|---|---|---|---|---|---|---|---|
+| 24/25 | 13s Boys | 90m Hurdles (76cm) | 15.91 | Josh Jones | Northern Suburbs | inaugural | 15.23 Nicholas Fijan 2026 | `data/results/littlearesults/2024_17_NMZ/241129F080.htm` |
+| 24/25 | 13s Boys | 200m Hurdles (76cm) | 31.90 | Raff Oppedisano | Ryde | inaugural | 29.25 Nicholas Fijan 2026 | `data/results/littlearesults/2024_17_NMZ/241129F088.htm` |
+| 24/25 | 13s Girls | 200m Hurdles (76cm) | 32.30 | Madison Tabrett | Cherrybrook | inaugural | 32.14 Bree Madigan Wong 2025 | `data/results/littlearesults/2024_17_NMZ/241129F087.htm` |
+| 24/25 | 14s Boys | 300m Hurdles (76cm) | 45.84 | Thomas Eaton | Northern Suburbs | inaugural | 45.75 Max Williamson 2026 | `data/results/littlearesults/2024_17_NMZ/241129F090.htm` |
+| 24/25 | 14s Boys | Shot Put (4kg) | 10.75m | Alfa Tai | Northern Suburbs | inaugural | 13.07m Deyron Dela Cruz 2026 | `data/results/littlearesults/2024_17_NMZ/241129F236.htm` |
+| 24/25 | 14s Girls | 90m Hurdles (76cm) | 15.95 | Jacqueline Pawsey | Ryde | inaugural | 15.19 Olivia Toshack 2025 | `data/results/littlearesults/2024_17_NMZ/241129F081.htm` |
+| 24/25 | 14s Girls | 300m Hurdles (76cm) | 52.67 | Jacqueline Pawsey | Ryde | inaugural | 48.43 Olivia Toshack 2025 | `data/results/littlearesults/2024_17_NMZ/241129F089.htm` |
+| 24/25 | 14s Girls | Javelin (500g) | 21.11m | Hannah Lambert | North Rocks Carlingford | inaugural | 29.41m Pippa Wang 2026 | `data/results/littlearesults/2024_17_NMZ/241129F247.htm` |
+| 24/25 | 16s Boys | 100m | 12.42 | Ratu Viliame Lewanavanua | North Rocks Carlingford | inaugural | 12.05 Marcus Bosnic 2026 | `data/results/littlearesults/2024_17_NMZ/241129F324.htm` |
+| 24/25 | 16s Boys | 200m | 25.27 | Ratu Viliame Lewanavanua | North Rocks Carlingford | inaugural | 23.60 Michael Kolosakas 2026 | `data/results/littlearesults/2024_17_NMZ/241129F326.htm` |
+| 24/25 | 16s Boys | 400m | 56.84 | Matteo Shipman | Northern Suburbs | inaugural | 54.62 Charlie Watkins 2025 | `data/results/littlearesults/2024_17_NMZ/241129F330.htm` |
+| 24/25 | 16s Boys | 1500m | 5:14.42 | Michael Perry | North Rocks Carlingford | inaugural | 4:41.86 Beau Snashall 2026 | `data/results/littlearesults/2024_17_NMZ/241129F336.htm` |
+| 24/25 | 16s Boys | 110m Hurdles (76cm) | 15.64 | Samuel Price | Cherrybrook | inaugural | 15.09 Kyan Seale 2026 | `data/results/littlearesults/2024_17_NMZ/241129F328.htm` |
+| 24/25 | 16s Boys | High Jump | 1.81m | Ratu Viliame Lewanavanua | North Rocks Carlingford | inaugural | 1.82m Kyan Seale 2026 | `data/results/littlearesults/2024_17_NMZ/241129F342.htm` |
+| 24/25 | 16s Girls | 100m | 14.64 | Kara Hazon | North Rocks Carlingford | inaugural | 12.50 Olivia Loring 2026 | `data/results/littlearesults/2024_17_NMZ/241129F323.htm` |
+| 24/25 | 16s Girls | 200m | 29.38 | Chiara Ewing | Parramatta | inaugural | 27.58 Sienna Wade 2026 | `data/results/littlearesults/2024_17_NMZ/241129F325.htm` |
+| 24/25 | 16s Girls | 3000m | 11:28.80 | Jessica Loring | Parramatta | inaugural | 10:43.30 Sienna Wade 2026 | `data/results/littlearesults/2024_17_NMZ/241129F339.htm` |
+| 24/25 | 16s Girls | 1500m Walk | 7:14.24 | Jessica Loring | Parramatta | inaugural | 6:46.97 Sophie Polkinghorne 2025 | `data/results/littlearesults/2024_17_NMZ/241129F337.htm` |
+| 24/25 | 16s Girls | 400m Hurdles (76cm) | 1:26.59 | Ainsley Alexander | Northern Suburbs | inaugural | 1:11.04 MiaRose Everson 2026 | `data/results/littlearesults/2024_17_NMZ/241129F331.htm` |
+| 24/25 | 16s Girls | High Jump | 1.25m | Zoe Connell | Cherrybrook | inaugural | 1.50m Nisini Rajapaksha Mudiyanse 2025 | `data/results/littlearesults/2024_17_NMZ/241129F341.htm` |
+| 24/25 | 16s Girls | Long Jump | 4.52m | Lisara Seneviratne | Parramatta | inaugural | 5.59m Olivia Loring 2026 | `data/results/littlearesults/2024_17_NMZ/241129F343.htm` |
+| 24/25 | 16s Girls | Triple Jump | 10.02m | Lisara Seneviratne | Parramatta | inaugural | 12.28m Olivia Loring 2026 | `data/results/littlearesults/2024_17_NMZ/241129F345.htm` |
+| 25/26 | 13s Boys | 90m Hurdles (76cm) | 15.79 | Max Williamson | Ryde | beat 15.91 Josh Jones 2024 | 15.23 Nicholas Fijan 2026 | `data/results/athleticlive/2025_59284/individual-2165605.json` |
+| 25/26 | 13s Boys | 200m Hurdles (76cm) | 30.76 | Max Williamson | Ryde | beat 31.90 Raff Oppedisano 2024 | 29.25 Nicholas Fijan 2026 | `data/results/athleticlive/2025_59284/individual-2165727.json` |
+| 25/26 | 14s Girls | Javelin (500g) | 24.81m | Claire Wang | Ryde | beat 21.11m Hannah Lambert 2024 | 29.41m Pippa Wang 2026 | `data/results/athleticlive/2025_59284/individual-2165519.json` |
+| 25/26 | 16s Boys | 200m | 24.61 | Jamie Kastelan | North Rocks Carlingford | beat 25.27 Ratu Viliame Lewanavanua 2024 | 23.60 Michael Kolosakas 2026 | `data/results/athleticlive/2025_59284/individual-2165449.json` |
+| 25/26 | 16s Girls | 400m | 1:17.35 | Lily Jin | North Rocks Carlingford | inaugural | 1:00.47 Sienna Wade 2026 | `data/results/athleticlive/2025_59284/individual-2165579.json` |
+| 25/26 | 16s Girls | 800m | 2:24.02 | Sophie Polkinghorne | North Rocks Carlingford | inaugural | 2:22.35 Sienna Wade 2026 | `data/results/athleticlive/2025_59284/individual-2165386.json` |
+| 25/26 | 16s Girls | 1500m | 5:03.93 | Sophie Polkinghorne | North Rocks Carlingford | inaugural | 4:54.09 Sienna Wade 2026 | `data/results/athleticlive/2025_59284/individual-2165660.json` |
+| 25/26 | 16s Girls | 100m Hurdles (76cm) | 18.42 | Elina Setsiripaiboon | Northern Suburbs | inaugural | 17.33 Alice Truong 2026 | `data/results/athleticlive/2025_59284/individual-2165396.json` |
+| 25/26 | 16s Girls | Long Jump | 4.53m | Nisini Rajapaksha Mudiyanse | Cherrybrook | beat 4.52m Lisara Seneviratne 2024 | 5.59m Olivia Loring 2026 | `data/results/athleticlive/2025_59284/individual-2165440.json` |
+| 25/26 | 16s Girls | Triple Jump | 10.41m | Nisini Rajapaksha Mudiyanse | Cherrybrook | beat 10.02m Lisara Seneviratne 2024 | 12.28m Olivia Loring 2026 | `data/results/athleticlive/2025_59284/individual-2165598.json` |
+| 25/26 | 17s Girls | 1500m Walk | 7:04.02 | Jessica Loring | Parramatta | beat 7:06.40 Jasmyn Mc Donald 2014 | 6:35.77 Sophie Polkinghorne 2026 | `data/results/athleticlive/2025_59284/individual-2165368.json` |
+| 25/26 | U20 Boys | 200m | 28.70 | Aaron Pease | Ryde | inaugural | 25.91 Ansson So 2026 | `data/results/athleticlive/2025_59284/individual-2165556.json` |
+| 25/26 | U20 Boys | 800m | 2:24.86 | Aaron Pease | Ryde | inaugural | 1:59.79 Benjamin Woodhouse 2026 | `data/results/athleticlive/2025_59284/individual-2165427.json` |
+| 25/26 | U20 Boys | Shot Put (6kg) | 5.22m | Jacob Thurston | North Rocks Carlingford | inaugural | 11.24m Justin Billingsley 2026 | `data/results/athleticlive/2025_59284/individual-2165528.json` |
+| 25/26 | U20 Boys | Javelin (800g) | 44.24m | Justin Billingsley | Cherrybrook | inaugural | 48.74m Ryan Redhead 2026 | `data/results/athleticlive/2025_59284/individual-2165339.json` |
+| 25/26 | U20 Boys | Long Jump | 5.45m | Lewis Wong | North Rocks Carlingford | inaugural | 6.12m Tomasi Waqabaca 2026 | `data/results/athleticlive/2025_59284/individual-2165520.json` |
+| 25/26 | U20 Girls | 3000m | 16:43.98 | Yao Xuan (Cara) Zhong | Parramatta | inaugural | 15:33.10 Yao Xuan (Cara) Zhong 2026 | `data/results/athleticlive/2025_59284/individual-2165333.json` |
 
 ## ⚠️ Records that predate their event
 
